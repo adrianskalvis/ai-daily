@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-29",
+ "updated": "2026-11-29T13:25:42.209718+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "d43683188248c62a",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
+   "source": "TechCrunch (via Google News)",
+   "category": "ai",
+   "llm": "Claude",
+   "published": "2026-11-28T20:45:00+00:00",
+   "why": "In 6 sources",
+   "score": 11.0,
+   "also_in": [
+    "Mezha.net (via Google News)",
+    "Superpower Daily (via Google News)",
+    "Deccan Chronicle (via Google News)",
+    "Unite.AI (via Google News)",
+    "The420 (via Google News)"
+   ]
+  },
+  {
+   "id": "00b58e4385b88b96",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "source": "Hacker News",
+   "category": "code",
+   "published": "2026-11-28T10:37:40+00:00",
+   "why": "HN 970 points",
+   "score": 9.0,
+   "hn_points": 970,
+   "hn_url": "https://news.ycombinator.com/item?id=50676390",
+   "kind": "hn"
+  },
+  {
+   "id": "a47ff2eccf687aa7",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Other",
+   "published": "2026-11-28T11:57:04+00:00",
+   "why": "HN 311 points",
+   "score": 9.0,
+   "hn_points": 311,
+   "hn_url": "https://news.ycombinator.com/item?id=50676752",
+   "kind": "hn"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 59677.0,
+    "change_24h": 0.93
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1651.74,
+    "change_24h": 0.45
+   },
+   {
+    "symbol": "SOL",
+    "usd": 71.54,
+    "change_24h": 1.27
+   }
+  ],
+  "updated": "2026-11-29T13:26:00.286697+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Weigh and measure items before listing so the shipping option is right the first time."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}

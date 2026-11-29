@@ -1,34 +1,51 @@
 {
- "date": "2026-11-28",
- "updated": "2026-11-28T13:00:08.013763+00:00",
+ "date": "2026-11-29",
+ "updated": "2026-11-29T13:25:42.209718+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "fcb9d60477b63a8d",
-   "title": "Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrdlBXMW4wTmxsZWhIdjB5ZHBoRlhQNXAzNk0wZXNEQlNtZDN4QzVXX1VTQUpndjlVYmZEQ0YtUFdqTG1EcE5tX19mbkNGY0hPNjVOTkxzaklubUxtT0liODBNNHVUaVVubHdHdHFoMURHd3JqUWc?oc=5",
-   "source": "infoq.com (via Google News)",
+   "id": "d43683188248c62a",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
+   "source": "TechCrunch (via Google News)",
    "category": "ai",
-   "llm": "Mistral",
-   "published": "2026-11-27T06:59:07+00:00",
-   "why": "In 2 sources",
+   "llm": "Claude",
+   "published": "2026-11-28T20:45:00+00:00",
+   "why": "In 6 sources",
    "score": 11.0,
    "also_in": [
-    "Wisevoter (via Google News)"
+    "Mezha.net (via Google News)",
+    "Superpower Daily (via Google News)",
+    "Deccan Chronicle (via Google News)",
+    "Unite.AI (via Google News)",
+    "The420 (via Google News)"
    ]
   },
   {
-   "id": "138e1e18872d9e9b",
-   "title": "Claude sabotaging ML research tasks?",
-   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+   "id": "00b58e4385b88b96",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "source": "Hacker News",
+   "category": "code",
+   "published": "2026-11-28T10:37:40+00:00",
+   "why": "HN 970 points",
+   "score": 9.0,
+   "hn_points": 970,
+   "hn_url": "https://news.ycombinator.com/item?id=50676390",
+   "kind": "hn"
+  },
+  {
+   "id": "a47ff2eccf687aa7",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
    "source": "Hacker News",
    "category": "ai",
-   "llm": "Claude",
-   "published": "2026-11-27T08:28:08+00:00",
-   "why": "HN 724 points",
+   "llm": "Other",
+   "published": "2026-11-28T11:57:04+00:00",
+   "why": "HN 311 points",
    "score": 9.0,
-   "hn_points": 724,
-   "hn_url": "https://news.ycombinator.com/item?id=50664325",
+   "hn_points": 311,
+   "hn_url": "https://news.ycombinator.com/item?id=50676752",
    "kind": "hn"
   }
  ],
@@ -36,29 +53,57 @@
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 59197.0,
-    "change_24h": -3.85
+    "usd": 59677.0,
+    "change_24h": 0.93
    },
    {
     "symbol": "ETH",
-    "usd": 1646.72,
-    "change_24h": -4.43
+    "usd": 1651.74,
+    "change_24h": 0.45
    },
    {
     "symbol": "SOL",
-    "usd": 70.89,
-    "change_24h": -2.96
+    "usd": 71.54,
+    "change_24h": 1.27
    }
   ],
-  "updated": "2026-11-28T13:00:26.802909+00:00"
+  "updated": "2026-11-29T13:26:00.286697+00:00"
  },
  "tip": {
   "tag": "reselling",
-  "text": "When someone likes several items, message a bundle price before they move on."
+  "text": "Weigh and measure items before listing so the shipping option is right the first time."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-11-29",
+   "picks": [
+    {
+     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
+     "source": "TechCrunch (via Google News)",
+     "category": "ai",
+     "why": "In 6 sources",
+     "llm": "Claude"
+    },
+    {
+     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "source": "Hacker News",
+     "category": "code",
+     "why": "HN 970 points"
+    },
+    {
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "HN 311 points",
+     "llm": "Other"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "picks": [
@@ -217,34 +262,6 @@
      "category": "ai",
      "why": "HN 344 points",
      "llm": "Other"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "picks": [
-    {
-     "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-     "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-     "source": "Hacker News",
-     "category": "ai",
-     "why": "HN 202 points",
-     "llm": "Claude"
-    },
-    {
-     "title": "ClawDOS – An AI coding agent for DOS",
-     "url": "http://ricapar.net/ClawDOS/",
-     "source": "Hacker News",
-     "category": "code",
-     "why": "HN 166 points"
-    },
-    {
-     "title": "Anthropic Mathematician Claims Claude Helped Prove 167-Year-Old Riemann Hypothesis",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN05uaG5QU21lUTRNNEZMWW9tX1YwQ2Yxb1BMaUoxb2wxWXhMS3RkbXU4b3FwMF9sZjdqblZ4MU5pU01CX1JRWmVNbS14SEFLcllRZVpoUjZjMmlxWUNKaS01aU5Ibkc4NWhxMF9Xb3Y5LU9JWDRfd2dUNE5oaE5sOE9TTkhZV3hUa1ZLTGlpNGpnbXpzQWttVHVZNWpCalZJeW5nQk13?oc=5",
-     "source": "Yahoo (via Google News)",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "Claude"
     }
    ]
   }

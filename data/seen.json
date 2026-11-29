@@ -385,6 +385,21 @@
    "date": "2026-11-28",
    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
    "title": "Claude sabotaging ML research tasks?"
+  },
+  "d43683188248c62a": {
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’"
+  },
+  "00b58e4385b88b96": {
+   "date": "2026-11-29",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
+  },
+  "a47ff2eccf687aa7": {
+   "date": "2026-11-29",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
   }
  }
 }
