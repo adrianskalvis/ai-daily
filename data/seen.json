@@ -400,6 +400,21 @@
    "date": "2026-11-29",
    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
+  },
+  "4c2f3d837df99e55": {
+   "date": "2026-11-30",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed",
+   "title": "Introducing Mistral Multimodal Embed"
+  },
+  "aaf7a170ff7e5a10": {
+   "date": "2026-11-30",
+   "url": "https://weights-as-code.pages.dev/",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)"
+  },
+  "319c1a1713244bb2": {
+   "date": "2026-11-30",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
   }
  }
 }

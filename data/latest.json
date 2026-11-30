@@ -1,51 +1,45 @@
 {
- "date": "2026-11-29",
- "updated": "2026-11-29T13:25:42.209718+00:00",
+ "date": "2026-11-30",
+ "updated": "2026-11-30T15:28:56.558080+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "d43683188248c62a",
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
-   "source": "TechCrunch (via Google News)",
+   "id": "4c2f3d837df99e55",
+   "title": "Introducing Mistral Multimodal Embed",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "source": "Mistral AI",
    "category": "ai",
-   "llm": "Claude",
-   "published": "2026-11-28T20:45:00+00:00",
-   "why": "In 6 sources",
-   "score": 11.0,
-   "also_in": [
-    "Mezha.net (via Google News)",
-    "Superpower Daily (via Google News)",
-    "Deccan Chronicle (via Google News)",
-    "Unite.AI (via Google News)",
-    "The420 (via Google News)"
-   ]
+   "llm": "Mistral",
+   "published": "2026-11-30T12:00:18+00:00",
+   "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+   "why": "Official release",
+   "score": 14.0
   },
   {
-   "id": "00b58e4385b88b96",
-   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "id": "aaf7a170ff7e5a10",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+   "url": "https://weights-as-code.pages.dev/",
    "source": "Hacker News",
-   "category": "code",
-   "published": "2026-11-28T10:37:40+00:00",
-   "why": "HN 970 points",
-   "score": 9.0,
-   "hn_points": 970,
-   "hn_url": "https://news.ycombinator.com/item?id=50676390",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-11-30T13:00:19+00:00",
+   "why": "HN 205 points",
+   "score": 11.1,
+   "hn_points": 205,
+   "hn_url": "https://news.ycombinator.com/item?id=50699217",
    "kind": "hn"
   },
   {
-   "id": "a47ff2eccf687aa7",
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "id": "319c1a1713244bb2",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
    "source": "Hacker News",
-   "category": "ai",
-   "llm": "Other",
-   "published": "2026-11-28T11:57:04+00:00",
-   "why": "HN 311 points",
+   "category": "code",
+   "published": "2026-11-29T10:46:31+00:00",
+   "why": "HN 646 points",
    "score": 9.0,
-   "hn_points": 311,
-   "hn_url": "https://news.ycombinator.com/item?id=50676752",
+   "hn_points": 646,
+   "hn_url": "https://news.ycombinator.com/item?id=50686688",
    "kind": "hn"
   }
  ],
@@ -53,29 +47,57 @@
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 59677.0,
-    "change_24h": 0.93
+    "usd": 58683.0,
+    "change_24h": -2.03
    },
    {
     "symbol": "ETH",
-    "usd": 1651.74,
-    "change_24h": 0.45
+    "usd": 1631.33,
+    "change_24h": -1.66
    },
    {
     "symbol": "SOL",
-    "usd": 71.54,
-    "change_24h": 1.27
+    "usd": 70.5,
+    "change_24h": -2.08
    }
   ],
-  "updated": "2026-11-29T13:26:00.286697+00:00"
+  "updated": "2026-11-30T15:29:11.527785+00:00"
  },
  "tip": {
   "tag": "reselling",
-  "text": "Weigh and measure items before listing so the shipping option is right the first time."
+  "text": "Keep a stock of poly mailers, tape and tissue so you can ship the same day."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-11-30",
+   "picks": [
+    {
+     "title": "Introducing Mistral Multimodal Embed",
+     "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+     "source": "Mistral AI",
+     "category": "ai",
+     "why": "Official release",
+     "llm": "Mistral"
+    },
+    {
+     "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+     "url": "https://weights-as-code.pages.dev/",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "HN 205 points",
+     "llm": "Gemini"
+    },
+    {
+     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+     "source": "Hacker News",
+     "category": "code",
+     "why": "HN 646 points"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "picks": [
@@ -234,34 +256,6 @@
      "source": "Hacker News",
      "category": "code",
      "why": "HN 336 points"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "picks": [
-    {
-     "title": "How to build and maintain an agentic evaluation",
-     "url": "https://huggingface.co/blog/agentic-evals",
-     "source": "Hugging Face Blog",
-     "category": "guides",
-     "why": "Official post"
-    },
-    {
-     "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-     "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-     "source": "Hacker News",
-     "category": "ai",
-     "why": "HN 620 points",
-     "llm": "Qwen"
-    },
-    {
-     "title": "Show HN: I built a game where you are an LLM's subagent",
-     "url": "https://github.com/gulivan/worker755",
-     "source": "Hacker News",
-     "category": "ai",
-     "why": "HN 344 points",
-     "llm": "Other"
     }
    ]
   }
