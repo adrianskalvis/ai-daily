@@ -1,75 +1,107 @@
 {
- "date": "2026-11-30",
- "updated": "2026-11-30T15:28:56.558080+00:00",
+ "date": "2026-12-02",
+ "updated": "2026-12-01T22:40:48.814833+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "4c2f3d837df99e55",
-   "title": "Introducing Mistral Multimodal Embed",
-   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-   "source": "Mistral AI",
+   "id": "25a0f5bd979e357c",
+   "title": "Mistral AI Releases Clipstral Open-Weight 1.24B Multimodal Embedding Model Under Apache 2.0",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEZSQXlYcHRMMFBsN2pLYUVOVzB3SEt5cmFiX2JKVnBNZ1VmMk9GaEhMazNKOWd0dnRNaWMyVU1JMnYtWE0xU1dBWGZpSzRfcXcwWEZ0SnY0dGZlamNEcjdtTWxFMWpVdnpDTW5ybVp5RjNqampnRXQ3Ymg5RXpuQzRfWndmMGhGdHpjX3QtQWVlRlh0LWhSQzQ4YzE?oc=5",
+   "source": "CASRAI (via Google News)",
    "category": "ai",
    "llm": "Mistral",
-   "published": "2026-11-30T12:00:18+00:00",
-   "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
-   "why": "Official release",
-   "score": 14.0
+   "published": "2026-12-01T14:43:40+00:00",
+   "why": "In 2 sources",
+   "score": 15.5,
+   "also_in": [
+    "TestingCatalog AI News (via Google News)"
+   ]
   },
   {
-   "id": "aaf7a170ff7e5a10",
-   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-   "url": "https://weights-as-code.pages.dev/",
-   "source": "Hacker News",
+   "id": "edc6d3799d6043c0",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google AI Blog",
    "category": "ai",
    "llm": "Gemini",
-   "published": "2026-11-30T13:00:19+00:00",
-   "why": "HN 205 points",
-   "score": 11.1,
-   "hn_points": 205,
-   "hn_url": "https://news.ycombinator.com/item?id=50699217",
-   "kind": "hn"
+   "published": "2026-11-30T15:00:00+00:00",
+   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "why": "In 2 sources",
+   "score": 15.0,
+   "also_in": [
+    "blog.google (via Google News)"
+   ]
   },
   {
-   "id": "319c1a1713244bb2",
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "source": "Hacker News",
+   "id": "f95a414dae326ade",
+   "title": "Automation and more in GitHub Copilot for JetBrains",
+   "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+   "source": "GitHub Changelog · Copilot",
    "category": "code",
-   "published": "2026-11-29T10:46:31+00:00",
-   "why": "HN 646 points",
-   "score": 9.0,
-   "hn_points": 646,
-   "hn_url": "https://news.ycombinator.com/item?id=50686688",
-   "kind": "hn"
+   "published": "2026-11-30T19:59:59+00:00",
+   "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains.",
+   "why": "In 2 sources",
+   "score": 11.0,
+   "also_in": [
+    "The GitHub Blog (via Google News)"
+   ]
   }
  ],
  "crypto": {
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 58683.0,
-    "change_24h": -2.03
+    "usd": 59867.0,
+    "change_24h": 1.71
    },
    {
     "symbol": "ETH",
-    "usd": 1631.33,
-    "change_24h": -1.66
+    "usd": 1660.6,
+    "change_24h": 0.58
    },
    {
     "symbol": "SOL",
-    "usd": 70.5,
-    "change_24h": -2.08
+    "usd": 72.52,
+    "change_24h": 1.23
    }
   ],
-  "updated": "2026-11-30T15:29:11.527785+00:00"
+  "updated": "2026-12-01T22:41:06.514807+00:00"
  },
  "tip": {
   "tag": "reselling",
-  "text": "Keep a stock of poly mailers, tape and tissue so you can ship the same day."
+  "text": "Reuse clean boxes and mailers. Buyers care about the item, not fresh packaging."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-02",
+   "picks": [
+    {
+     "title": "Mistral AI Releases Clipstral Open-Weight 1.24B Multimodal Embedding Model Under Apache 2.0",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEZSQXlYcHRMMFBsN2pLYUVOVzB3SEt5cmFiX2JKVnBNZ1VmMk9GaEhMazNKOWd0dnRNaWMyVU1JMnYtWE0xU1dBWGZpSzRfcXcwWEZ0SnY0dGZlamNEcjdtTWxFMWpVdnpDTW5ybVp5RjNqampnRXQ3Ymg5RXpuQzRfWndmMGhGdHpjX3QtQWVlRlh0LWhSQzQ4YzE?oc=5",
+     "source": "CASRAI (via Google News)",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "Mistral"
+    },
+    {
+     "title": "We're rolling out a new model training control for Search Services History.",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+     "source": "Google AI Blog",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "Gemini"
+    },
+    {
+     "title": "Automation and more in GitHub Copilot for JetBrains",
+     "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+     "source": "GitHub Changelog · Copilot",
+     "category": "code",
+     "why": "In 2 sources"
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "picks": [
@@ -200,62 +232,6 @@
      "category": "ai",
      "why": "HN 491 points",
      "llm": "Claude"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "picks": [
-    {
-     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-     "source": "OpenAI News",
-     "category": "ai",
-     "why": "In 3 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "GPT 6.2 Astra Solves a Historical Mystery",
-     "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-     "source": "Simon Willison",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "Japan’s SBI, SMFG launch Solana joint venture for stablecoin payments and tokenization",
-     "url": "https://www.theblock.co/news/business/2026-11-25-japans-sbi-smfg-tap-solana-stablecoin-tokenization-joint-venture-446131",
-     "source": "The Block",
-     "category": "crypto",
-     "why": "In 2 sources"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "picks": [
-    {
-     "title": "Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG1KWnZ3U0RzWUpsWUplSWlGLXBqaDNmOURyZjE0NW1qblJCa2cwSDh3cDNnY1hGZ3MxNGVreFVCWjlsTldla2NFdmhzczU0bzJHdndGUXVwV3VSTzNyVFVzbk9XQWljdzhWMkZZQmpTQzc1eFphb0xOcHpvQXZzbzFPWE9kQ1otOHfSAYoBQVVfeXFMTVRtSlp2d1NEc1lKbFlKZUlpRi1wamgzZjlEcmYxNDVtam5SQmtnMEg4d3AzZ2NYRmdzMTRla3hVQlo5bE5XZWtjRXZoc3M1NG8yR3Z3RlF1cFd1Uk8zclRVc25PV0FpY3c4VjJGWUJqU0M3NXhaYW9MTnB6b0F2c28xT1hPZENaLTh3?oc=5",
-     "source": "MarkTechPost (via Google News)",
-     "category": "ai",
-     "why": "In 4 sources",
-     "llm": "Claude"
-    },
-    {
-     "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUdkSUFqUUdSaDIwclBOdjhNS2ltR3hsOW4tQTlMTzAzVjVrazZLN3J1eWJsYm02NDBOcUFlLXdoRV9CY3F2OHdwb215cm5mamdRZTBBS19keDhieXZiQ080SnJlTFVsNEpjNkEzMlBjOUhTSHNHTzZwNHJiYTBzSnpDemUwdFNxTXNDRHB3VEs5cnhIUTJpZ1FMd3Z1OTBXRG00Q0dlSmlqUW53eEd2dDJKaVJlRDVQdXFB?oc=5",
-     "source": "TechCrunch (via Google News)",
-     "category": "ai",
-     "why": "In 4 sources",
-     "llm": "Claude"
-    },
-    {
-     "title": "LLM agents work for their parent companies, not for you",
-     "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-     "source": "Hacker News",
-     "category": "code",
-     "why": "HN 336 points"
     }
    ]
   }

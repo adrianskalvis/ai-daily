@@ -415,6 +415,21 @@
    "date": "2026-11-30",
    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
+  },
+  "25a0f5bd979e357c": {
+   "date": "2026-12-02",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEZSQXlYcHRMMFBsN2pLYUVOVzB3SEt5cmFiX2JKVnBNZ1VmMk9GaEhMazNKOWd0dnRNaWMyVU1JMnYtWE0xU1dBWGZpSzRfcXcwWEZ0SnY0dGZlamNEcjdtTWxFMWpVdnpDTW5ybVp5RjNqampnRXQ3Ymg5RXpuQzRfWndmMGhGdHpjX3QtQWVlRlh0LWhSQzQ4YzE?oc=5",
+   "title": "Mistral AI Releases Clipstral Open-Weight 1.24B Multimodal Embedding Model Under Apache 2.0"
+  },
+  "edc6d3799d6043c0": {
+   "date": "2026-12-02",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+   "title": "We're rolling out a new model training control for Search Services History."
+  },
+  "f95a414dae326ade": {
+   "date": "2026-12-02",
+   "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+   "title": "Automation and more in GitHub Copilot for JetBrains"
   }
  }
 }
