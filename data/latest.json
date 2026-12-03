@@ -1,79 +1,118 @@
 {
- "date": "2026-12-02",
- "updated": "2026-12-01T22:40:48.814833+00:00",
+ "date": "2026-12-03",
+ "updated": "2026-12-03T03:51:13.104691+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "25a0f5bd979e357c",
-   "title": "Mistral AI Releases Clipstral Open-Weight 1.24B Multimodal Embedding Model Under Apache 2.0",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEZSQXlYcHRMMFBsN2pLYUVOVzB3SEt5cmFiX2JKVnBNZ1VmMk9GaEhMazNKOWd0dnRNaWMyVU1JMnYtWE0xU1dBWGZpSzRfcXcwWEZ0SnY0dGZlamNEcjdtTWxFMWpVdnpDTW5ybVp5RjNqampnRXQ3Ymg5RXpuQzRfWndmMGhGdHpjX3QtQWVlRlh0LWhSQzQ4YzE?oc=5",
-   "source": "CASRAI (via Google News)",
-   "category": "ai",
-   "llm": "Mistral",
-   "published": "2026-12-01T14:43:40+00:00",
-   "why": "In 2 sources",
-   "score": 15.5,
-   "also_in": [
-    "TestingCatalog AI News (via Google News)"
-   ]
-  },
-  {
-   "id": "edc6d3799d6043c0",
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "source": "Google AI Blog",
+   "id": "bef04c4cd1bf5227",
+   "title": "Gemini 4 Live and Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "source": "Hacker News",
    "category": "ai",
    "llm": "Gemini",
-   "published": "2026-11-30T15:00:00+00:00",
-   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-   "why": "In 2 sources",
-   "score": 15.0,
+   "published": "2026-12-02T17:13:01+00:00",
+   "why": "In 14 sources",
+   "score": 26.5,
    "also_in": [
-    "blog.google (via Google News)"
+    "VentureBeat (via Google News)",
+    "blog.google (via Google News)",
+    "SiliconANGLE (via Google News)",
+    "The Decoder (via Google News)",
+    "Ars Technica (via Google News)",
+    "The American Bazaar (via Google News)",
+    "TestingCatalog AI News (via Google News)",
+    "Thurrott.com (via Google News)",
+    "App Developer Magazine (via Google News)",
+    "jetstream.blog (via Google News)",
+    "The Economic Times (via Google News)",
+    "BigGo Finance (via Google News)",
+    "Kingy AI (via Google News)"
+   ],
+   "hn_points": 125,
+   "hn_url": "https://news.ycombinator.com/item?id=50732125",
+   "kind": "hn"
+  },
+  {
+   "id": "472e764eb88a464d",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at…",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "OpenAI (via Google News)"
    ]
   },
   {
-   "id": "f95a414dae326ade",
-   "title": "Automation and more in GitHub Copilot for JetBrains",
-   "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
-   "source": "GitHub Changelog · Copilot",
-   "category": "code",
-   "published": "2026-11-30T19:59:59+00:00",
-   "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains.",
-   "why": "In 2 sources",
-   "score": 11.0,
-   "also_in": [
-    "The GitHub Blog (via Google News)"
-   ]
+   "id": "622a06fa28d80911",
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "source": "Hugging Face Blog",
+   "category": "guides",
+   "published": "2026-12-02T15:59:23+00:00",
+   "why": "Official release",
+   "score": 10.0
   }
  ],
  "crypto": {
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 59867.0,
-    "change_24h": 1.71
+    "usd": 59329.0,
+    "change_24h": -0.67
    },
    {
     "symbol": "ETH",
-    "usd": 1660.6,
-    "change_24h": 0.58
+    "usd": 1662.46,
+    "change_24h": 0.11
    },
    {
     "symbol": "SOL",
-    "usd": 72.52,
-    "change_24h": 1.23
+    "usd": 71.18,
+    "change_24h": -1.52
    }
   ],
-  "updated": "2026-12-01T22:41:06.514807+00:00"
+  "updated": "2026-12-03T03:51:32.207011+00:00"
  },
  "tip": {
   "tag": "reselling",
-  "text": "Reuse clean boxes and mailers. Buyers care about the item, not fresh packaging."
+  "text": "Print the label at home or use a parcel locker to skip the queue at the post office."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-03",
+   "picks": [
+    {
+     "title": "Gemini 4 Live and Gemini 4 Live Translate",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "In 14 sources",
+     "llm": "Gemini"
+    },
+    {
+     "title": "Bringing dots to more people in ChatGPT",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+     "source": "OpenAI News",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "GPT"
+    },
+    {
+     "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+     "url": "https://huggingface.co/blog/allenai/molmoweb2",
+     "source": "Hugging Face Blog",
+     "category": "guides",
+     "why": "Official release"
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "picks": [
@@ -204,34 +243,6 @@
      "source": "Hacker News",
      "category": "mac",
      "why": "HN 397 points"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "picks": [
-    {
-     "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-     "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-     "source": "Hacker News",
-     "category": "ai",
-     "why": "HN 350 points",
-     "llm": "GPT"
-    },
-    {
-     "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-     "url": "https://huggingface.co/blog/training-swarms",
-     "source": "Hugging Face Blog",
-     "category": "guides",
-     "why": "Official post"
-    },
-    {
-     "title": "Much shorter version of GRH Lean verification from Anthropic",
-     "url": "https://github.com/lsernau/grh-lean",
-     "source": "Hacker News",
-     "category": "ai",
-     "why": "HN 491 points",
-     "llm": "Claude"
     }
    ]
   }

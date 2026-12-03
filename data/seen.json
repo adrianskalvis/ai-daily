@@ -430,6 +430,21 @@
    "date": "2026-12-02",
    "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
    "title": "Automation and more in GitHub Copilot for JetBrains"
+  },
+  "bef04c4cd1bf5227": {
+   "date": "2026-12-03",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+   "title": "Gemini 4 Live and Gemini 4 Live Translate"
+  },
+  "472e764eb88a464d": {
+   "date": "2026-12-03",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "title": "Bringing dots to more people in ChatGPT"
+  },
+  "622a06fa28d80911": {
+   "date": "2026-12-03",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
   }
  }
 }

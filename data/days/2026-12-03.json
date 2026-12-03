@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-03",
+ "updated": "2026-12-03T03:51:13.104691+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "bef04c4cd1bf5227",
+   "title": "Gemini 4 Live and Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-02T17:13:01+00:00",
+   "why": "In 14 sources",
+   "score": 26.5,
+   "also_in": [
+    "VentureBeat (via Google News)",
+    "blog.google (via Google News)",
+    "SiliconANGLE (via Google News)",
+    "The Decoder (via Google News)",
+    "Ars Technica (via Google News)",
+    "The American Bazaar (via Google News)",
+    "TestingCatalog AI News (via Google News)",
+    "Thurrott.com (via Google News)",
+    "App Developer Magazine (via Google News)",
+    "jetstream.blog (via Google News)",
+    "The Economic Times (via Google News)",
+    "BigGo Finance (via Google News)",
+    "Kingy AI (via Google News)"
+   ],
+   "hn_points": 125,
+   "hn_url": "https://news.ycombinator.com/item?id=50732125",
+   "kind": "hn"
+  },
+  {
+   "id": "472e764eb88a464d",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at…",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "OpenAI (via Google News)"
+   ]
+  },
+  {
+   "id": "622a06fa28d80911",
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "source": "Hugging Face Blog",
+   "category": "guides",
+   "published": "2026-12-02T15:59:23+00:00",
+   "why": "Official release",
+   "score": 10.0
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 59329.0,
+    "change_24h": -0.67
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1662.46,
+    "change_24h": 0.11
+   },
+   {
+    "symbol": "SOL",
+    "usd": 71.18,
+    "change_24h": -1.52
+   }
+  ],
+  "updated": "2026-12-03T03:51:32.207011+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Print the label at home or use a parcel locker to skip the queue at the post office."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}
