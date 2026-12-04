@@ -1,90 +1,128 @@
 {
- "date": "2026-12-03",
- "updated": "2026-12-03T03:51:13.104691+00:00",
+ "date": "2026-12-04",
+ "updated": "2026-12-04T05:14:41.603831+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "bef04c4cd1bf5227",
-   "title": "Gemini 4 Live and Gemini 4 Live Translate",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "source": "Hacker News",
-   "category": "ai",
-   "llm": "Gemini",
-   "published": "2026-12-02T17:13:01+00:00",
-   "why": "In 14 sources",
-   "score": 26.5,
+   "id": "41e11555b7d3c421",
+   "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWlBVSHhCYkNWaFVyUm1RbUJVSFlKUFpIUmFRUUV6T01yRmRZajJ0ZDd3SXlkQjNjSl9lWlFhYi1YdkNoRHlUeHVab2dIamJCeEVOQ0N3?oc=5",
+   "source": "Ynetnews (via Google News)",
+   "category": "reselling",
+   "published": "2026-12-03T21:36:35+00:00",
+   "why": "In 21 sources",
+   "score": 26.0,
    "also_in": [
-    "VentureBeat (via Google News)",
-    "blog.google (via Google News)",
-    "SiliconANGLE (via Google News)",
-    "The Decoder (via Google News)",
-    "Ars Technica (via Google News)",
-    "The American Bazaar (via Google News)",
-    "TestingCatalog AI News (via Google News)",
-    "Thurrott.com (via Google News)",
-    "App Developer Magazine (via Google News)",
-    "jetstream.blog (via Google News)",
-    "The Economic Times (via Google News)",
-    "BigGo Finance (via Google News)",
-    "Kingy AI (via Google News)"
-   ],
-   "hn_points": 125,
-   "hn_url": "https://news.ycombinator.com/item?id=50732125",
-   "kind": "hn"
-  },
-  {
-   "id": "472e764eb88a464d",
-   "title": "Bringing dots to more people in ChatGPT",
-   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "source": "OpenAI News",
-   "category": "ai",
-   "llm": "GPT",
-   "published": "2026-12-02T00:00:00+00:00",
-   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at…",
-   "why": "In 2 sources",
-   "score": 14.0,
-   "also_in": [
-    "OpenAI (via Google News)"
+    "The Straits Times (via Google News)",
+    "Henry Herald (via Google News)",
+    "Toronto Star (via Google News)",
+    "The Batesville Daily Guard (via Google News)",
+    "AOL.com (via Google News)",
+    "Los Angeles Daily News (via Google News)",
+    "couriernews.com (via Google News)",
+    "The Spec (via Google News)",
+    "News-Press NOW (via Google News)",
+    "The Killeen Daily Herald (via Google News)",
+    "WTVR.com (via Google News)",
+    "Jacksonville Daily Progress (via Google News)",
+    "Terre Haute Tribune-Star (via Google News)",
+    "Santa Fe New Mexican (via Google News)",
+    "KKTV (via Google News)",
+    "KTLA (via Google News)",
+    "23ABC News Bakersfield (via Google News)",
+    "ABC15 Arizona (via Google News)",
+    "WISN (via Google News)",
+    "KSBY News (via Google News)"
    ]
   },
   {
-   "id": "622a06fa28d80911",
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "source": "Hugging Face Blog",
-   "category": "guides",
-   "published": "2026-12-02T15:59:23+00:00",
-   "why": "Official release",
-   "score": 10.0
+   "id": "e6feb77fd1b322cc",
+   "title": "Introducing Mistral Crash Dynamics.",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "source": "Mistral AI",
+   "category": "ai",
+   "llm": "Mistral",
+   "published": "2026-12-03T12:00:09+00:00",
+   "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+   "why": "In 2 sources",
+   "score": 18.04,
+   "also_in": [
+    "Hacker News"
+   ],
+   "hn_points": 152,
+   "hn_url": "https://news.ycombinator.com/item?id=50745806"
+  },
+  {
+   "id": "36c7f1e7a273fa44",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Google AI Blog",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-03T18:00:00+00:00",
+   "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+   "why": "In 2 sources",
+   "score": 15.0,
+   "also_in": [
+    "blog.google (via Google News)"
+   ]
   }
  ],
  "crypto": {
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 59329.0,
-    "change_24h": -0.67
+    "usd": 51444.0,
+    "change_24h": -12.21
    },
    {
     "symbol": "ETH",
-    "usd": 1662.46,
-    "change_24h": 0.11
+    "usd": 1571.58,
+    "change_24h": -4.43
    },
    {
     "symbol": "SOL",
-    "usd": 71.18,
-    "change_24h": -1.52
+    "usd": 67.17,
+    "change_24h": -4.46
    }
   ],
-  "updated": "2026-12-03T03:51:32.207011+00:00"
+  "updated": "2026-12-04T05:14:59.905242+00:00"
  },
  "tip": {
   "tag": "reselling",
-  "text": "Print the label at home or use a parcel locker to skip the queue at the post office."
+  "text": "Fold clothes neatly and add a short thank-you note. Repeat buyers come from small touches."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-04",
+   "picks": [
+    {
+     "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWlBVSHhCYkNWaFVyUm1RbUJVSFlKUFpIUmFRUUV6T01yRmRZajJ0ZDd3SXlkQjNjSl9lWlFhYi1YdkNoRHlUeHVab2dIamJCeEVOQ0N3?oc=5",
+     "source": "Ynetnews (via Google News)",
+     "category": "reselling",
+     "why": "In 21 sources"
+    },
+    {
+     "title": "Introducing Mistral Crash Dynamics.",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+     "source": "Mistral AI",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "Mistral"
+    },
+    {
+     "title": "Introducing mid-conversation instructions in the Gemini API",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "source": "Google AI Blog",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "Gemini"
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "picks": [
@@ -215,34 +253,6 @@
      "category": "ai",
      "why": "HN 724 points",
      "llm": "Claude"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "picks": [
-    {
-     "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
-     "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
-     "source": "Meta Newsroom",
-     "category": "ai",
-     "why": "Notable",
-     "llm": "Llama"
-    },
-    {
-     "title": "OpenAI fixes billing error, leaving GPT-6.2 users hitting limits faster",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWdodFNyY0JqWEdzaHowQlNrVXZMb1B5SUh4Z0ZpZVFzNG9weVFXUTVOZUZMVE1YaURlVC0xQU03ejZZclZmYjdNdXpka3lHMWpyTnhuWG9Pdzhwb2VNSUlUZkJyZjZDTHhrRDZNVEJWTzRpdTdfZ0EyZ2hOR19MYlVVejBpNUtZYUt1SEFBbmo5YlkxRW1mVXdNMGhOb2R2VG81U2xFWQ?oc=5",
-     "source": "Superpower Daily (via Google News)",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "AMD-specific fork of llama.cpp",
-     "url": "https://devnull.land/amd-specific-llama-cpp",
-     "source": "Hacker News",
-     "category": "mac",
-     "why": "HN 397 points"
     }
    ]
   }
