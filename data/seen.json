@@ -1,36 +1,6 @@
 {
  "version": 1,
  "items": {
-  "9c22661ce9de81e3": {
-   "date": "2026-11-04",
-   "url": "https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air",
-   "title": "GitHub Copilot is now available in JetBrains Air"
-  },
-  "9b0f1b3870f8f7bf": {
-   "date": "2026-11-04",
-   "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights",
-   "title": "Qwen 3.8 27B on my laptop can interpret model weights, too"
-  },
-  "26c6032e1d267765": {
-   "date": "2026-11-04",
-   "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-   "title": "Accelerating engineering for the physical world"
-  },
-  "75679f5aa60bfcf8": {
-   "date": "2026-11-04",
-   "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-   "title": "Daybreak Red is now available in AWS GovCloud (US-East)"
-  },
-  "a2357e701f020223": {
-   "date": "2026-11-04",
-   "url": "https://openai.com/index/cisco-cyber",
-   "title": "How Cisco defends at machine speed with OpenAI"
-  },
-  "ea007e16eb2f9e07": {
-   "date": "2026-11-04",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNXzdsbldSOG5PZzFtWFRpdHFHTDkzRGo0Rm9oZUVYREVxZk1DdVdyWmNkUVNWajlnTmRCT0REeVAtSzhyR2E3MWNUZjlOVGowdzVFOHlpX2xYLUplWS1jVDN0Y1BKT2x6ZEszSmpDSTlHTG9uYnJZa2NWaEZwSzMwNXNmS0dKcVc2V3g2SEhKY2JSNkdTdXo4c3RsMGpXdk9teVozSmlJTHVvOE9PT1g0VEVaS0Q?oc=5",
-   "title": "Tip about Facebook Marketplace listing leads to felony arrest"
-  },
   "3a06f84c0f51a102": {
    "date": "2026-11-05",
    "url": "https://openai.com/index/openai-to-acquire-pierre",
@@ -460,6 +430,26 @@
    "date": "2026-12-04",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
    "title": "Introducing mid-conversation instructions in the Gemini API"
+  },
+  "a232781b8212f872": {
+   "date": "2026-12-05",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDJibFFQeFJTbkZBMk9lcWpUa2ZwN2RzcXNYZUNDQ0gyUDFmMjV0SnREZW5Dem1GaDlHMVVhVmhvQUhralppY0hFXzRhZDRZSnlLdWRudGhsNnBHSEQ0Qi1KYXlkMnVOckdoQzZKNHBrQWhNUjNoWmJRalVEYldBT3JIUDNVWVRVOFNKV2x6TFQzZmZtRkoyUDBXOA?oc=5",
+   "title": "DeepSeek Sets Limits on Open-Weight AI Releases"
+  },
+  "9d249009f4cc6fda": {
+   "date": "2026-12-05",
+   "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+   "title": "GitHub Copilot in VS Code, November 2026 releases"
+  },
+  "98f0ee3b52a62dac": {
+   "date": "2026-12-05",
+   "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+   "title": "GitHub Copilot server-to-server authentication is now generally available"
+  },
+  "f51f5f4dfa9438d6": {
+   "date": "2026-12-05",
+   "url": "https://theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off"
   }
  }
 }

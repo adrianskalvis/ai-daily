@@ -1,100 +1,131 @@
 {
- "date": "2026-12-04",
- "updated": "2026-12-04T05:14:41.603831+00:00",
+ "date": "2026-12-05",
+ "updated": "2026-12-05T13:22:20.239162+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "41e11555b7d3c421",
-   "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWlBVSHhCYkNWaFVyUm1RbUJVSFlKUFpIUmFRUUV6T01yRmRZajJ0ZDd3SXlkQjNjSl9lWlFhYi1YdkNoRHlUeHVab2dIamJCeEVOQ0N3?oc=5",
-   "source": "Ynetnews (via Google News)",
-   "category": "reselling",
-   "published": "2026-12-03T21:36:35+00:00",
-   "why": "In 21 sources",
-   "score": 26.0,
-   "also_in": [
-    "The Straits Times (via Google News)",
-    "Henry Herald (via Google News)",
-    "Toronto Star (via Google News)",
-    "The Batesville Daily Guard (via Google News)",
-    "AOL.com (via Google News)",
-    "Los Angeles Daily News (via Google News)",
-    "couriernews.com (via Google News)",
-    "The Spec (via Google News)",
-    "News-Press NOW (via Google News)",
-    "The Killeen Daily Herald (via Google News)",
-    "WTVR.com (via Google News)",
-    "Jacksonville Daily Progress (via Google News)",
-    "Terre Haute Tribune-Star (via Google News)",
-    "Santa Fe New Mexican (via Google News)",
-    "KKTV (via Google News)",
-    "KTLA (via Google News)",
-    "23ABC News Bakersfield (via Google News)",
-    "ABC15 Arizona (via Google News)",
-    "WISN (via Google News)",
-    "KSBY News (via Google News)"
-   ]
-  },
-  {
-   "id": "e6feb77fd1b322cc",
-   "title": "Introducing Mistral Crash Dynamics.",
-   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-   "source": "Mistral AI",
+   "id": "a232781b8212f872",
+   "title": "DeepSeek Sets Limits on Open-Weight AI Releases",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDJibFFQeFJTbkZBMk9lcWpUa2ZwN2RzcXNYZUNDQ0gyUDFmMjV0SnREZW5Dem1GaDlHMVVhVmhvQUhralppY0hFXzRhZDRZSnlLdWRudGhsNnBHSEQ0Qi1KYXlkMnVOckdoQzZKNHBrQWhNUjNoWmJRalVEYldBT3JIUDNVWVRVOFNKV2x6TFQzZmZtRkoyUDBXOA?oc=5",
+   "source": "Technology Org (via Google News)",
    "category": "ai",
-   "llm": "Mistral",
-   "published": "2026-12-03T12:00:09+00:00",
-   "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
-   "why": "In 2 sources",
-   "score": 18.04,
-   "also_in": [
-    "Hacker News"
-   ],
-   "hn_points": 152,
-   "hn_url": "https://news.ycombinator.com/item?id=50745806"
-  },
-  {
-   "id": "36c7f1e7a273fa44",
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "source": "Google AI Blog",
-   "category": "ai",
-   "llm": "Gemini",
-   "published": "2026-12-03T18:00:00+00:00",
-   "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-   "why": "In 2 sources",
+   "llm": "DeepSeek",
+   "published": "2026-12-04T09:15:00+00:00",
+   "why": "In 3 sources",
    "score": 15.0,
    "also_in": [
-    "blog.google (via Google News)"
+    "BankInfoSecurity (via Google News)",
+    "The Defiant (via Google News)"
    ]
+  },
+  {
+   "id": "9d249009f4cc6fda",
+   "title": "GitHub Copilot in VS Code, November 2026 releases",
+   "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-04T20:53:47+00:00",
+   "summary": "This changelog highlights key updates from VS Code v1.145 , v1.146 , v1.147 , and v1.148 , shipped throughout November 2026.",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "The GitHub Blog (via Google News)"
+   ]
+  },
+  {
+   "id": "98f0ee3b52a62dac",
+   "title": "GitHub Copilot server-to-server authentication is now generally available",
+   "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-04T01:29:34+00:00",
+   "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October , this capability lets services and…",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "The GitHub Blog (via Google News)"
+   ]
+  },
+  {
+   "id": "f51f5f4dfa9438d6",
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-04T13:52:04+00:00",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "The Guardian (via Google News)"
+   ],
+   "hn_points": 263,
+   "hn_url": "https://news.ycombinator.com/item?id=50760716",
+   "kind": "hn"
   }
  ],
  "crypto": {
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 51444.0,
-    "change_24h": -12.21
+    "usd": 41497.0,
+    "change_24h": -19.91
    },
    {
     "symbol": "ETH",
-    "usd": 1571.58,
-    "change_24h": -4.43
+    "usd": 1273.3,
+    "change_24h": -19.1
    },
    {
     "symbol": "SOL",
-    "usd": 67.17,
-    "change_24h": -4.46
+    "usd": 53.61,
+    "change_24h": -18.36
    }
   ],
-  "updated": "2026-12-04T05:14:59.905242+00:00"
+  "updated": "2026-12-05T13:22:36.707647+00:00"
  },
  "tip": {
   "tag": "reselling",
-  "text": "Fold clothes neatly and add a short thank-you note. Repeat buyers come from small touches."
+  "text": "For local pickups meet in a busy public place in daylight, never at your home."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-05",
+   "picks": [
+    {
+     "title": "DeepSeek Sets Limits on Open-Weight AI Releases",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDJibFFQeFJTbkZBMk9lcWpUa2ZwN2RzcXNYZUNDQ0gyUDFmMjV0SnREZW5Dem1GaDlHMVVhVmhvQUhralppY0hFXzRhZDRZSnlLdWRudGhsNnBHSEQ0Qi1KYXlkMnVOckdoQzZKNHBrQWhNUjNoWmJRalVEYldBT3JIUDNVWVRVOFNKV2x6TFQzZmZtRkoyUDBXOA?oc=5",
+     "source": "Technology Org (via Google News)",
+     "category": "ai",
+     "why": "In 3 sources",
+     "llm": "DeepSeek"
+    },
+    {
+     "title": "GitHub Copilot in VS Code, November 2026 releases",
+     "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+     "source": "GitHub Changelog · Copilot",
+     "category": "code",
+     "why": "In 2 sources"
+    },
+    {
+     "title": "GitHub Copilot server-to-server authentication is now generally available",
+     "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+     "source": "GitHub Changelog · Copilot",
+     "category": "code",
+     "why": "In 2 sources"
+    },
+    {
+     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "GPT"
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "picks": [
@@ -232,27 +263,6 @@
      "category": "ai",
      "why": "HN 311 points",
      "llm": "Other"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "picks": [
-    {
-     "title": "Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrdlBXMW4wTmxsZWhIdjB5ZHBoRlhQNXAzNk0wZXNEQlNtZDN4QzVXX1VTQUpndjlVYmZEQ0YtUFdqTG1EcE5tX19mbkNGY0hPNjVOTkxzaklubUxtT0liODBNNHVUaVVubHdHdHFoMURHd3JqUWc?oc=5",
-     "source": "infoq.com (via Google News)",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "Mistral"
-    },
-    {
-     "title": "Claude sabotaging ML research tasks?",
-     "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-     "source": "Hacker News",
-     "category": "ai",
-     "why": "HN 724 points",
-     "llm": "Claude"
     }
    ]
   }
