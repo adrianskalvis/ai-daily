@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "3a06f84c0f51a102": {
-   "date": "2026-11-05",
-   "url": "https://openai.com/index/openai-to-acquire-pierre",
-   "title": "OpenAI to acquire Pierre Computer Company, Inc."
-  },
-  "f9743eda013cc0fd": {
-   "date": "2026-11-05",
-   "url": "https://youtube.com/watch?v=bJldMYfRvMQ",
-   "title": "Introducing ChatGPT Images 2.6"
-  },
-  "89209ab642b10e25": {
-   "date": "2026-11-05",
-   "url": "https://huggingface.co/blog/phonon-tts",
-   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks."
-  },
   "21548b5690e91a0e": {
    "date": "2026-11-06",
    "url": "https://youtube.com/watch?v=UTubvRLX2j4",
@@ -450,6 +435,21 @@
    "date": "2026-12-05",
    "url": "https://theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off"
+  },
+  "819f28e69b8a52d5": {
+   "date": "2026-12-06",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+  },
+  "3cf354dfaac52c2a": {
+   "date": "2026-12-06",
+   "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "title": "Anthropic is not living up to its ideals"
+  },
+  "5e0b8e7384530abd": {
+   "date": "2026-12-06",
+   "url": "https://mistral.ai/products/vibe",
+   "title": "Mistral Vibe: The coding agent for chonky codebases"
   }
  }
 }
