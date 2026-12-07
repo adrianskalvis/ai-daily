@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-07",
+ "updated": "2026-12-07T15:24:22.929792+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "c8e49425675e51a1",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "llm": "Other",
+   "published": "2026-12-07T05:33:18+00:00",
+   "summary": "Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc .",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "Hacker News"
+   ],
+   "hn_points": 1033,
+   "hn_url": "https://news.ycombinator.com/item?id=50783703"
+  },
+  {
+   "id": "597141b7e5cc75ae",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Claude",
+   "published": "2026-12-06T22:53:09+00:00",
+   "why": "HN 521 points",
+   "score": 9.0,
+   "hn_points": 521,
+   "hn_url": "https://news.ycombinator.com/item?id=50788769",
+   "kind": "hn"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 47264.0,
+    "change_24h": 2.08
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1458.06,
+    "change_24h": 1.84
+   },
+   {
+    "symbol": "SOL",
+    "usd": 61.23,
+    "change_24h": -0.8
+   }
+  ],
+  "updated": "2026-12-07T15:24:40.624626+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Keep all messages inside the app. Off-platform chat removes buyer and seller protection."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}

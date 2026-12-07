@@ -1,51 +1,37 @@
 {
- "date": "2026-12-06",
- "updated": "2026-12-06T13:31:30.650536+00:00",
+ "date": "2026-12-07",
+ "updated": "2026-12-07T15:24:22.929792+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "819f28e69b8a52d5",
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "source": "OpenAI News",
+   "id": "c8e49425675e51a1",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "source": "Simon Willison",
    "category": "ai",
-   "llm": "GPT",
-   "published": "2026-12-05T09:00:00+00:00",
-   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "why": "In 3 sources",
-   "score": 17.0,
+   "llm": "Other",
+   "published": "2026-12-07T05:33:18+00:00",
+   "summary": "Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc .",
+   "why": "In 2 sources",
+   "score": 14.0,
    "also_in": [
-    "Hacker News",
-    "OpenAI (via Google News)"
+    "Hacker News"
    ],
-   "hn_points": 1156,
-   "hn_url": "https://news.ycombinator.com/item?id=50775641"
+   "hn_points": 1033,
+   "hn_url": "https://news.ycombinator.com/item?id=50783703"
   },
   {
-   "id": "3cf354dfaac52c2a",
-   "title": "Anthropic is not living up to its ideals",
-   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "id": "597141b7e5cc75ae",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
    "source": "Hacker News",
    "category": "ai",
    "llm": "Claude",
-   "published": "2026-12-05T20:43:01+00:00",
-   "why": "HN 376 points",
+   "published": "2026-12-06T22:53:09+00:00",
+   "why": "HN 521 points",
    "score": 9.0,
-   "hn_points": 376,
-   "hn_url": "https://news.ycombinator.com/item?id=50777628",
-   "kind": "hn"
-  },
-  {
-   "id": "5e0b8e7384530abd",
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "url": "https://mistral.ai/products/vibe/",
-   "source": "Hacker News",
-   "category": "code",
-   "published": "2026-12-05T15:38:36+00:00",
-   "why": "HN 437 points",
-   "score": 9.0,
-   "hn_points": 437,
-   "hn_url": "https://news.ycombinator.com/item?id=50774578",
+   "hn_points": 521,
+   "hn_url": "https://news.ycombinator.com/item?id=50788769",
    "kind": "hn"
   }
  ],
@@ -53,31 +39,50 @@
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 46511.0,
-    "change_24h": 11.32
+    "usd": 47264.0,
+    "change_24h": 2.08
    },
    {
     "symbol": "ETH",
-    "usd": 1427.56,
-    "change_24h": 10.98
+    "usd": 1458.06,
+    "change_24h": 1.84
    },
    {
     "symbol": "SOL",
-    "usd": 60.99,
-    "change_24h": 12.48
+    "usd": 61.23,
+    "change_24h": -0.8
    }
   ],
-  "updated": "2026-12-06T13:31:48.207826+00:00"
+  "updated": "2026-12-07T15:24:40.624626+00:00"
  },
  "tip": {
   "tag": "reselling",
-  "text": "Accept only the platform's payment or cash in hand. Never send items before payment clears."
+  "text": "Keep all messages inside the app. Off-platform chat removes buyer and seller protection."
  },
- "sources_ok": 60,
- "sources_failed": [
-  "Google News · Meta Llama"
- ],
+ "sources_ok": 61,
+ "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-07",
+   "picks": [
+    {
+     "title": "LLM UI Smells & How to Avoid Them",
+     "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+     "source": "Simon Willison",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "Other"
+    },
+    {
+     "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+     "url": "https://twitter.com/game00dev/status/2129709935953076495",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "HN 521 points",
+     "llm": "Claude"
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "picks": [
@@ -222,34 +227,6 @@
      "source": "GitHub Changelog · Copilot",
      "category": "code",
      "why": "In 2 sources"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "picks": [
-    {
-     "title": "Introducing Mistral Multimodal Embed",
-     "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-     "source": "Mistral AI",
-     "category": "ai",
-     "why": "Official release",
-     "llm": "Mistral"
-    },
-    {
-     "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-     "url": "https://weights-as-code.pages.dev/",
-     "source": "Hacker News",
-     "category": "ai",
-     "why": "HN 205 points",
-     "llm": "Gemini"
-    },
-    {
-     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-     "source": "Hacker News",
-     "category": "code",
-     "why": "HN 646 points"
     }
    ]
   }
