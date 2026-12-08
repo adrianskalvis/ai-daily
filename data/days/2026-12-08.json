@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-08",
+ "updated": "2026-12-08T15:31:28.987084+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "9d8294588bf0e28a",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "why": "In 2 sources",
+   "score": 11.0,
+   "also_in": [
+    "OpenAI (via Google News)"
+   ]
+  },
+  {
+   "id": "bec2a757549e9e91",
+   "title": "TCS becomes first systems integrator to deploy Mistral’s AI crash dynamics model",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNelJ5M3E1Nmhpa3h1b3VoSjBVZU9OLVpXVWJ0U1o0bHdtX0lUdjctMXp0QW9pZG1oZnl6NDF4elpja1FlZHpyX3Rkck9rR1BHajRVWHNJNTFxR0Fxc1BtTEZ6SHRaUDNnUFFzd3JxaXhXclo5OWc5NWtHYXl5UmZjd1pQS2tRMWx1VXd6UE9rd0lvVlhwaTNPMGU0V0NHYVhtSEw5cWN3d2I5MFlKa2stU1NzMndHUDRDbzMyRHFCZjFQWGd1SDhqeGRsNXVlTTZHR2J4THVheUNrQzNUYnNGNWE2WXEtM0YwV2xTTGdLYWRyZ9IB9wFBVV95cUxNTEl3UTB3T3J2aE5TR1pUUXg4NzdPdzlXV2w2T21aR2RjN01WZFVGUmF2R21wOEtXRGxVUnRhN0N1YnR4b2s5MjRVRGVKRVRyaUlPM0FmRHFsM1JkZnBncFVFNDhDX2Q5Xzk0Rm14dEMzYW1aaC1rcWdnelp2eWZHRFB5QTJVbTZDYWFfaXpWbzdFb19OMm9oRXBEZUxzRUFxWUJ3b1ZNVzZ6eHVPUmxVMFVXYU0zWFpnbVluMFlwRWhScUo2OWoxa1BZQVZDWnQyTnlldjFLUVNvVGVmcE9nOElLSjZxbmlodVR6cm5MbGpValU2b1lr?oc=5",
+   "source": "Moneycontrol.com (via Google News)",
+   "category": "ai",
+   "llm": "Mistral",
+   "published": "2026-12-08T09:26:09+00:00",
+   "why": "In 5 sources",
+   "score": 10.0,
+   "also_in": [
+    "Business Standard (via Google News)",
+    "Analytics India Magazine (via Google News)",
+    "scanx.trade (via Google News)",
+    "Sahi (via Google News)"
+   ]
+  },
+  {
+   "id": "a49ddafe3b441399",
+   "title": "n8n n8n@3.6.0",
+   "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0",
+   "source": "n8n releases",
+   "category": "code",
+   "published": "2026-12-08T10:20:07+00:00",
+   "summary": "3.6.0 (2026-12-08) Bug Fixes AI Agent Node: Fix chat memory save after human-in-the-loop approval ( #45781 ) ( 6f6c543 ) ai-builder, core: Use the default node…",
+   "why": "Major release",
+   "score": 7.5,
+   "kind": "release"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 46681.0,
+    "change_24h": -0.76
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1415.39,
+    "change_24h": -2.67
+   },
+   {
+    "symbol": "SOL",
+    "usd": 58.8,
+    "change_24h": -3.66
+   }
+  ],
+  "updated": "2026-12-08T15:31:50.582214+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Be wary of buyers who overpay and ask for a refund of the difference. That is a classic scam."
+ },
+ "sources_ok": 58,
+ "sources_failed": [
+  "Google News · Anthropic",
+  "Google News · Gemini",
+  "Google News · Vinted (EU)"
+ ]
+}
