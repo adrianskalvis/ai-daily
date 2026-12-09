@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-09",
+ "updated": "2026-12-09T17:56:27.726758+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "dd7153896bf12c98",
+   "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+   "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+   "source": "CoinDesk",
+   "category": "crypto",
+   "published": "2026-12-08T22:50:56+00:00",
+   "summary": "https://investor.gamestop.com/news-releases/news-details/202...",
+   "why": "In 2 sources",
+   "score": 17.0,
+   "also_in": [
+    "Hacker News"
+   ],
+   "hn_points": 291,
+   "hn_url": "https://news.ycombinator.com/item?id=50816784"
+  },
+  {
+   "id": "cc87b25e86111816",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-08T08:00:00+00:00",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "OpenAI (via Google News)"
+   ]
+  },
+  {
+   "id": "dae8af6d855396c0",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-08T14:20:38+00:00",
+   "why": "In 2 sources",
+   "score": 11.0,
+   "also_in": [
+    "blog.google (via Google News)"
+   ]
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 50794.0,
+    "change_24h": 8.57
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1503.49,
+    "change_24h": 5.64
+   },
+   {
+    "symbol": "SOL",
+    "usd": 61.83,
+    "change_24h": 3.14
+   }
+  ],
+  "updated": "2026-12-09T17:56:46.836769+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Film yourself packing high-value items. Video settles most 'item not as described' claims."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}

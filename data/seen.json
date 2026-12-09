@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "5186d80b7eef5626": {
-   "date": "2026-11-08",
-   "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-   "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files"
-  },
-  "e66f4eeac8f3ba07": {
-   "date": "2026-11-08",
-   "url": "https://caleb.software/posts/claude-to-pi.html",
-   "title": "Goodbye Claude, Hello Pi"
-  },
-  "d8887a09bc5ec1d4": {
-   "date": "2026-11-08",
-   "url": "https://anthropic.com/research/components-of-agent-memory",
-   "title": "The Components of Agent Memory"
-  },
   "05304c12da748ee1": {
    "date": "2026-11-09",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pRmNhdS01UlVlYU5ldk5JMlNZTTFWczFxb1RXc2hURk5QeEZzSHdObFRYZzBnVXE0QnNTbXhuQzhvZFdlaHR4V0JtdDhsb3lkdUhTbEhLOE9uWUlVaFBQUGo5a0FnbHYxZWdoX29HMXphODhZM0E?oc=5",
@@ -445,6 +430,21 @@
    "date": "2026-12-08",
    "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0",
    "title": "n8n n8n@3.6.0"
+  },
+  "dd7153896bf12c98": {
+   "date": "2026-12-09",
+   "url": "https://coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+   "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price"
+  },
+  "cc87b25e86111816": {
+   "date": "2026-12-09",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak"
+  },
+  "dae8af6d855396c0": {
+   "date": "2026-12-09",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+   "title": "Nano Banana 3 brings precise creative control to your images"
   }
  }
 }
