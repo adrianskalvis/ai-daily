@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "05304c12da748ee1": {
-   "date": "2026-11-09",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pRmNhdS01UlVlYU5ldk5JMlNZTTFWczFxb1RXc2hURk5QeEZzSHdObFRYZzBnVXE0QnNTbXhuQzhvZFdlaHR4V0JtdDhsb3lkdUhTbEhLOE9uWUlVaFBQUGo5a0FnbHYxZWdoX29HMXphODhZM0E?oc=5",
-   "title": "GPT-6.2 Sol Launches in Gray Release, Debuts Atop Leaderboard With Per-Task Cost Just 11.8% of Opus 5.5"
-  },
-  "68ff5ed661ee40ec": {
-   "date": "2026-11-09",
-   "url": "https://thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
-   "title": "Goldman Sachs is pulling Claude Code from its bankers and traders"
-  },
-  "5e9d3fd0e59ccb77": {
-   "date": "2026-11-09",
-   "url": "https://github.com/synchopate/llama-modchip",
-   "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU"
-  },
   "95fd06b571da93e2": {
    "date": "2026-11-10",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWctMWdSek1tY1pVaWg4SXBfcHFRR0VYTHprRUI4OHFNZWs1VGp2YU5yUVJQdDNSVkVXS01uMmx0b0dOemlFZjFQNUVibmN3UkU2VkpvWDFkUG1qNnpobDZiVkF3VjlUOVBfdzNfVWJLcm52a2VIcjhJMDY0ZUg1dnJjR2dqZTdxQjh2N18wY3BhS2ctN0k3RA?oc=5",
@@ -445,6 +430,21 @@
    "date": "2026-12-09",
    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
    "title": "Nano Banana 3 brings precise creative control to your images"
+  },
+  "14fd495f21ac0df8": {
+   "date": "2026-12-10",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+   "title": "Try your Google AI Ultra plan in eligible coding agents"
+  },
+  "943cb21e642c292e": {
+   "date": "2026-12-10",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+   "title": "Gemini Transcribe 1"
+  },
+  "e378f0f157bfc8a7": {
+   "date": "2026-12-10",
+   "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+   "title": "Severity filters for GitHub Copilot code review"
   }
  }
 }

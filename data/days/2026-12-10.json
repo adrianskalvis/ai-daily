@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-10",
+ "updated": "2026-12-10T19:43:41.864289+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "14fd495f21ac0df8",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "Google AI Blog",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-09T22:30:00+00:00",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "why": "In 3 sources",
+   "score": 16.88,
+   "also_in": [
+    "Hacker News",
+    "blog.google (via Google News)"
+   ],
+   "hn_points": 94,
+   "hn_url": "https://news.ycombinator.com/item?id=50830140"
+  },
+  {
+   "id": "943cb21e642c292e",
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-10T17:17:34+00:00",
+   "why": "In 2 sources",
+   "score": 13.76,
+   "also_in": [
+    "The Tech Buzz (via Google News)"
+   ],
+   "hn_points": 238,
+   "hn_url": "https://news.ycombinator.com/item?id=50841026",
+   "kind": "hn"
+  },
+  {
+   "id": "e378f0f157bfc8a7",
+   "title": "Severity filters for GitHub Copilot code review",
+   "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-09T22:36:10+00:00",
+   "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.",
+   "why": "In 2 sources",
+   "score": 11.0,
+   "also_in": [
+    "remio (via Google News)"
+   ]
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 47357.0,
+    "change_24h": -4.78
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1468.35,
+    "change_24h": -1.0
+   },
+   {
+    "symbol": "SOL",
+    "usd": 59.21,
+    "change_24h": -3.15
+   }
+  ],
+  "updated": "2026-12-10T19:44:02.567837+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "List a few items every day instead of twenty at once. Fresh listings get more views."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}
