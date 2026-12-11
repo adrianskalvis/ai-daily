@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-11",
+ "updated": "2026-12-11T20:55:43.449451+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "a0beaac744c1327e",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-11T19:00:00+00:00",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "thumbnail": "https://i.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
+   "why": "In 6 sources",
+   "score": 24.0,
+   "also_in": [
+    "OpenAI (YouTube)",
+    "Hacker News",
+    "investingLive (via Google News)",
+    "Matthew Berman (YouTube)",
+    "Nate Herk (YouTube)"
+   ],
+   "hn_points": 593,
+   "hn_url": "https://news.ycombinator.com/item?id=50857431"
+  },
+  {
+   "id": "1cb5eefe994a5cb2",
+   "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5",
+   "source": "VentureBeat (via Google News)",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-11T19:04:15+00:00",
+   "why": "In 5 sources",
+   "score": 16.0,
+   "also_in": [
+    "Small Business Trends (via Google News)",
+    "Investing.com (via Google News)",
+    "Unite.AI (via Google News)",
+    "AI Weekly (via Google News)"
+   ]
+  },
+  {
+   "id": "7ede3a4b3614d20d",
+   "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+   "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-10T17:56:49+00:00",
+   "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into…",
+   "why": "In 2 sources",
+   "score": 12.5,
+   "also_in": [
+    "The GitHub Blog (via Google News)"
+   ]
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 46523.0,
+    "change_24h": -1.72
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1436.36,
+    "change_24h": -2.01
+   },
+   {
+    "symbol": "SOL",
+    "usd": 56.09,
+    "change_24h": -4.75
+   }
+  ],
+  "updated": "2026-12-11T20:56:04.466517+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Relist or refresh items that have had no views in two weeks."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}

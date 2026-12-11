@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "95fd06b571da93e2": {
-   "date": "2026-11-10",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWctMWdSek1tY1pVaWg4SXBfcHFRR0VYTHprRUI4OHFNZWs1VGp2YU5yUVJQdDNSVkVXS01uMmx0b0dOemlFZjFQNUVibmN3UkU2VkpvWDFkUG1qNnpobDZiVkF3VjlUOVBfdzNfVWJLcm52a2VIcjhJMDY0ZUg1dnJjR2dqZTdxQjh2N18wY3BhS2ctN0k3RA?oc=5",
-   "title": "Anthropic launches new Claude Fable and Mythos 5.2 models"
-  },
-  "f4c5282f5ec06388": {
-   "date": "2026-11-10",
-   "url": "https://youtube.com/shorts/4sV2Wzo1V1s",
-   "title": "Meet Claude Fable 5.2"
-  },
-  "773234e7b2aca6b3": {
-   "date": "2026-11-10",
-   "url": "https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot",
-   "title": "Claude Fable 5.2 in GitHub Copilot"
-  },
   "fc6b6a56df7b3650": {
    "date": "2026-11-11",
    "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
@@ -445,6 +430,21 @@
    "date": "2026-12-10",
    "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
    "title": "Severity filters for GitHub Copilot code review"
+  },
+  "a0beaac744c1327e": {
+   "date": "2026-12-11",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "title": "Introducing GPT‑6.3 Astra"
+  },
+  "1cb5eefe994a5cb2": {
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5",
+   "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode"
+  },
+  "7ede3a4b3614d20d": {
+   "date": "2026-12-11",
+   "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+   "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits"
   }
  }
 }
