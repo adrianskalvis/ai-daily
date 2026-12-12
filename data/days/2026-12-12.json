@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-12",
+ "updated": "2026-12-12T19:41:27.444145+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "7b467ee777e9df43",
+   "title": "GPT-6.3 Astra in GitHub Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-12T00:36:06+00:00",
+   "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot.",
+   "why": "In 3 sources",
+   "score": 18.0,
+   "also_in": [
+    "The GitHub Blog (via Google News)",
+    "NeoTeo (via Google News)"
+   ]
+  },
+  {
+   "id": "aa95dd3fcdc4f9e9",
+   "title": "OpenAI launches new flagship model GPT-6.3 Astra",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+   "source": "Fortune (via Google News)",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-11T19:00:00+00:00",
+   "why": "In 4 sources",
+   "score": 15.0,
+   "also_in": [
+    "MacRumors (via Google News)",
+    "Thurrott.com (via Google News)",
+    "Techloy (via Google News)"
+   ]
+  },
+  {
+   "id": "4f63e3d2be7372c1",
+   "title": "Audio and Video Understanding in GPT-6.3 Astra",
+   "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+   "source": "OpenAI (YouTube)",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-11T21:07:55+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "UkrMedia News (via Google News)"
+   ],
+   "kind": "video"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 47707.0,
+    "change_24h": 2.27
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1461.82,
+    "change_24h": 1.42
+   },
+   {
+    "symbol": "SOL",
+    "usd": 57.44,
+    "change_24h": 2.24
+   }
+  ],
+  "updated": "2026-12-12T19:41:43.790083+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Answer questions within an hour when you can. Slow replies lose impatient buyers."
+ },
+ "sources_ok": 60,
+ "sources_failed": [
+  "Google News · Anthropic"
+ ]
+}

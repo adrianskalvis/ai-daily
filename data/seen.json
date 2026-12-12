@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "fc6b6a56df7b3650": {
-   "date": "2026-11-11",
-   "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
-   "title": "Gemini 4 Carbon is now available"
-  },
-  "519fe7bf48efed3b": {
-   "date": "2026-11-11",
-   "url": "https://youtube.com/watch?v=YewAJPawE7I",
-   "title": "Introducing Claude Whiteboards, Sheets, and Data"
-  },
-  "0fe8b882dbb9b0ec": {
-   "date": "2026-11-11",
-   "url": "https://github.blog/changelog/2026-11-10-gemini-4-carbon-in-github-copilot",
-   "title": "Gemini 4 Carbon in GitHub Copilot"
-  },
   "cce714811b519a82": {
    "date": "2026-11-12",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
@@ -445,6 +430,21 @@
    "date": "2026-12-11",
    "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
    "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits"
+  },
+  "7b467ee777e9df43": {
+   "date": "2026-12-12",
+   "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+   "title": "GPT-6.3 Astra in GitHub Copilot"
+  },
+  "aa95dd3fcdc4f9e9": {
+   "date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+   "title": "OpenAI launches new flagship model GPT-6.3 Astra"
+  },
+  "4f63e3d2be7372c1": {
+   "date": "2026-12-12",
+   "url": "https://youtube.com/watch?v=DGDYHz6j2-8",
+   "title": "Audio and Video Understanding in GPT-6.3 Astra"
   }
  }
 }
