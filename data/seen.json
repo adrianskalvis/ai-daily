@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "cce714811b519a82": {
-   "date": "2026-11-12",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
-   "title": "Gemini Decisions API: Fast, calibrated multimodal decisions"
-  },
-  "17b80a11b6e1ea36": {
-   "date": "2026-11-12",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONmJpckpNaFROYTdvdnJTZFJJODNfaXdQYW1PQkgxWW9zNTEtRFN6ZmlkNTE2clI4akJad2ZDS0t2YmZaM2RtckIxamo4UUk2VVI3TFZWblBmTlZlb0VTX0FYOU5MZl8wY0hlTUJJSGxrUC00MzhxNl9NdlJLdnZueFZDSE5za2xxYVBGV1dtNE1teUZJOUg2d201OVJfUnFrQ0Rxbkx3ZTdoUXJSVEJTUVhsNA?oc=5",
-   "title": "Google Launches Gemini 4 Carbon as Its Strongest Model for Autonomous AI Agents"
-  },
-  "88e62dcb316dd43d": {
-   "date": "2026-11-12",
-   "url": "https://blog.modelcontextprotocol.io/posts/mcp-release-cycle",
-   "title": "A More Predictable Release Cycle for MCP"
-  },
   "a8d5fa7d24b3647f": {
    "date": "2026-11-13",
    "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
@@ -445,6 +430,21 @@
    "date": "2026-12-12",
    "url": "https://youtube.com/watch?v=DGDYHz6j2-8",
    "title": "Audio and Video Understanding in GPT-6.3 Astra"
+  },
+  "9ea6c27106ec9a0e": {
+   "date": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IWmt2Z3FVNTFqSURxc1JYWHlsMHJzZzdCeFFxUm84NGhpQmZnbk5jWWxlSElad2Q4SEptX1VreGpUTlVvVHhmNENUVGhBVlU4cFFJd1hvQWNhWGxoMGVpeHoyWlZQM1RmSHNFbEJralpWaVhtb1F0ddIBeEFVX3lxTE1IWmt2Z3FVNTFqSURxc1JYWHlsMHJzZzdCeFFxUm84NGhpQmZnbk5jWWxlSElad2Q4SEptX1VreGpUTlVvVHhmNENUVGhBVlU4cFFJd1hvQWNhWGxoMGVpeHoyWlZQM1RmSHNFbEJralpWaVhtb1F0dQ?oc=5",
+   "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price"
+  },
+  "edd0991a2df6464e": {
+   "date": "2026-12-13",
+   "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+   "title": "Decision models in GitHub Copilot"
+  },
+  "ea9402caaa9d659e": {
+   "date": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0FfSFdNU2JkRFlrYVRLRDZ0dkRIUlhpclRKbHV2b1Z2MkNsMG44X1VTdmdBbzJ0SkZQUFBOQ2YzNVJiZlVDUnFxdGZ6bFBqQ1ozWG9pWHhGb3JEeVVPbWpnV1d6TUJOa1gtdmpkX1MzSG1pOTJPWktiUWVIdGptZERYazg1V3JKMHlfa3ZtbU9ZZw?oc=5",
+   "title": "From Broadcom’s AI Surge to OpenAI’s GPT-6.3 and More: This Week in Tech"
   }
  }
 }
