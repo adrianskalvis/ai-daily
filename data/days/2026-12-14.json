@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-14",
+ "updated": "2026-12-14T20:55:25.462214+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "cf9e7f8b7e085ae9",
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "DeepSeek",
+   "published": "2026-12-14T12:40:17+00:00",
+   "why": "In 15 sources",
+   "score": 27.0,
+   "also_in": [
+    "VentureBeat (via Google News)",
+    "Fello AI (via Google News)",
+    "MarkTechPost (via Google News)",
+    "Crypto Briefing (via Google News)",
+    "The Decoder (via Google News)",
+    "Unite.AI (via Google News)",
+    "remio (via Google News)",
+    "AI Weekly (via Google News)",
+    "BigGo Finance (via Google News)",
+    "KarloBag.eu (via Google News)",
+    "MLQ.ai (via Google News)",
+    "explainx.ai (via Google News)",
+    "news.lavx.hu (via Google News)",
+    "NeoTeo (via Google News)"
+   ],
+   "hn_points": 1584,
+   "hn_url": "https://news.ycombinator.com/item?id=50889013",
+   "kind": "hn"
+  },
+  {
+   "id": "596894ac2d3e333e",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-14T20:00:00+00:00",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday…",
+   "why": "In 2 sources",
+   "score": 11.0,
+   "also_in": [
+    "OpenAI (via Google News)"
+   ]
+  },
+  {
+   "id": "7887a50cfe26f2fc",
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
+   "source": "Hacker News",
+   "category": "code",
+   "published": "2026-12-14T17:12:31+00:00",
+   "why": "HN 240 points",
+   "score": 8.8,
+   "hn_points": 240,
+   "hn_url": "https://news.ycombinator.com/item?id=50893169",
+   "kind": "hn"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 46585.0,
+    "change_24h": -2.86
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1435.88,
+    "change_24h": -2.83
+   },
+   {
+    "symbol": "SOL",
+    "usd": 56.55,
+    "change_24h": -2.43
+   }
+  ],
+  "updated": "2026-12-14T20:55:46.130689+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Note where the item was bought and how often it was worn. Honest history builds trust."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}
