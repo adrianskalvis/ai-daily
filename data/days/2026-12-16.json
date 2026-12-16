@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-16",
+ "updated": "2026-12-16T00:23:43.595218+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "2da9cdc89c363c6d",
+   "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-15T21:31:11+00:00",
+   "summary": "Kimi K3.1 Pro , Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.",
+   "why": "In 2 sources",
+   "score": 21.0,
+   "also_in": [
+    "The GitHub Blog (via Google News)"
+   ]
+  },
+  {
+   "id": "175c6ba53705d9e3",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-15T17:53:30+00:00",
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "why": "In 3 sources",
+   "score": 15.0,
+   "also_in": [
+    "Google AI Blog",
+    "blog.google (via Google News)"
+   ]
+  },
+  {
+   "id": "547eb3e54a832c10",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-15T09:55:26+00:00",
+   "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
+   "why": "In 3 sources",
+   "score": 14.22,
+   "also_in": [
+    "Hacker News",
+    "blog.google (via Google News)"
+   ],
+   "hn_points": 111,
+   "hn_url": "https://news.ycombinator.com/item?id=50911482"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 44270.0,
+    "change_24h": -2.95
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1380.02,
+    "change_24h": -0.23
+   },
+   {
+    "symbol": "SOL",
+    "usd": 54.9,
+    "change_24h": -1.33
+   }
+  ],
+  "updated": "2026-12-16T00:24:13.138835+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Sell in Latvian and English. A two-language description reaches both local and EU buyers."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}
