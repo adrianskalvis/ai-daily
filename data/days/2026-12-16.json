@@ -1,81 +1,76 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16T00:23:43.595218+00:00",
+ "updated": "2026-12-16T15:24:43.968030+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "2da9cdc89c363c6d",
-   "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-   "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+   "id": "4474ad40f1555cd4",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-15T18:00:00+00:00",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "OpenAI (via Google News)"
+   ]
+  },
+  {
+   "id": "97201f1d0630bcee",
+   "title": "GitHub Enterprise Server 3.23 is now generally available",
+   "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
    "source": "GitHub Changelog · Copilot",
    "category": "code",
-   "published": "2026-12-15T21:31:11+00:00",
-   "summary": "Kimi K3.1 Pro , Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.",
+   "published": "2026-12-15T20:55:08+00:00",
+   "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform.",
+   "why": "Official post",
+   "score": 12.0
+  },
+  {
+   "id": "6276ecf02783ca15",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-15T06:00:00+00:00",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
    "why": "In 2 sources",
-   "score": 21.0,
+   "score": 11.0,
    "also_in": [
-    "The GitHub Blog (via Google News)"
+    "OpenAI (via Google News)"
    ]
-  },
-  {
-   "id": "175c6ba53705d9e3",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "llm": "Gemini",
-   "published": "2026-12-15T17:53:30+00:00",
-   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-   "why": "In 3 sources",
-   "score": 15.0,
-   "also_in": [
-    "Google AI Blog",
-    "blog.google (via Google News)"
-   ]
-  },
-  {
-   "id": "547eb3e54a832c10",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "llm": "Gemini",
-   "published": "2026-12-15T09:55:26+00:00",
-   "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
-   "why": "In 3 sources",
-   "score": 14.22,
-   "also_in": [
-    "Hacker News",
-    "blog.google (via Google News)"
-   ],
-   "hn_points": 111,
-   "hn_url": "https://news.ycombinator.com/item?id=50911482"
   }
  ],
  "crypto": {
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 44270.0,
-    "change_24h": -2.95
+    "usd": 43114.0,
+    "change_24h": -4.13
    },
    {
     "symbol": "ETH",
-    "usd": 1380.02,
-    "change_24h": -0.23
+    "usd": 1325.64,
+    "change_24h": -4.17
    },
    {
     "symbol": "SOL",
-    "usd": 54.9,
-    "change_24h": -1.33
+    "usd": 54.37,
+    "change_24h": -1.67
    }
   ],
-  "updated": "2026-12-16T00:24:13.138835+00:00"
+  "updated": "2026-12-16T15:25:16.166792+00:00"
  },
  "tip": {
   "tag": "reselling",
   "text": "Sell in Latvian and English. A two-language description reaches both local and EU buyers."
  },
- "sources_ok": 61,
- "sources_failed": []
+ "sources_ok": 60,
+ "sources_failed": [
+  "Google News · Vinted (EU)"
+ ]
 }
