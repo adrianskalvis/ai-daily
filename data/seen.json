@@ -1,16 +1,6 @@
 {
  "version": 1,
  "items": {
-  "87d7014c15ee68a3": {
-   "date": "2026-11-16",
-   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-   "title": "A step toward defining the Standard Model on a lattice"
-  },
-  "e3915f7e4cf071c4": {
-   "date": "2026-11-16",
-   "url": "https://openai.com/index/the-kings-trust-and-openai",
-   "title": "The King’s Trust and OpenAI launch £1m partnership"
-  },
   "cfcc7acb02e9ca79": {
    "date": "2026-11-17",
    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
@@ -445,6 +435,21 @@
    "date": "2026-12-16",
    "url": "https://openai.com/index/enterprise-ai-in-2027",
    "title": "AI use is accelerating. So is the gap between companies."
+  },
+  "057414f2b5dcbfa7": {
+   "date": "2026-12-17",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+  },
+  "07fc61cf5d9f9304": {
+   "date": "2026-12-17",
+   "url": "https://github.com/saadkamal/opensky",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive"
+  },
+  "8024999d41d015ed": {
+   "date": "2026-12-17",
+   "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+   "title": "Enterprise teams now support up to 15,000 members"
   }
  }
 }

@@ -1,47 +1,54 @@
 {
- "date": "2026-12-16",
- "updated": "2026-12-16T15:24:43.968030+00:00",
+ "date": "2026-12-17",
+ "updated": "2026-12-17T10:58:31.733395+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "4474ad40f1555cd4",
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "source": "OpenAI News",
+   "id": "057414f2b5dcbfa7",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-16T20:03:38+00:00",
+   "why": "In 3 sources",
+   "score": 17.0,
+   "also_in": [
+    "Hacker News",
+    "blog.google (via Google News)"
+   ],
+   "hn_points": 322,
+   "hn_url": "https://news.ycombinator.com/item?id=50925298"
+  },
+  {
+   "id": "07fc61cf5d9f9304",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "Hacker News",
    "category": "ai",
    "llm": "GPT",
-   "published": "2026-12-15T18:00:00+00:00",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+   "published": "2026-12-16T15:19:06+00:00",
    "why": "In 2 sources",
    "score": 14.0,
    "also_in": [
-    "OpenAI (via Google News)"
-   ]
+    "MLQ.ai (via Google News)"
+   ],
+   "hn_points": 526,
+   "hn_url": "https://news.ycombinator.com/item?id=50920909",
+   "kind": "hn"
   },
   {
-   "id": "97201f1d0630bcee",
-   "title": "GitHub Enterprise Server 3.23 is now generally available",
-   "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+   "id": "8024999d41d015ed",
+   "title": "Enterprise teams now support up to 15,000 members",
+   "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
    "source": "GitHub Changelog · Copilot",
    "category": "code",
-   "published": "2026-12-15T20:55:08+00:00",
-   "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform.",
-   "why": "Official post",
-   "score": 12.0
-  },
-  {
-   "id": "6276ecf02783ca15",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "source": "OpenAI News",
-   "category": "ai",
-   "llm": "GPT",
-   "published": "2026-12-15T06:00:00+00:00",
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
+   "published": "2026-12-16T21:24:56+00:00",
+   "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams.",
    "why": "In 2 sources",
    "score": 11.0,
    "also_in": [
-    "OpenAI (via Google News)"
+    "The GitHub Blog (via Google News)"
    ]
   }
  ],
@@ -49,31 +56,59 @@
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 43114.0,
-    "change_24h": -4.13
+    "usd": 45402.0,
+    "change_24h": 3.9
    },
    {
     "symbol": "ETH",
-    "usd": 1325.64,
-    "change_24h": -4.17
+    "usd": 1423.04,
+    "change_24h": 4.1
    },
    {
     "symbol": "SOL",
-    "usd": 54.37,
-    "change_24h": -1.67
+    "usd": 56.76,
+    "change_24h": 2.77
    }
   ],
-  "updated": "2026-12-16T15:25:16.166792+00:00"
+  "updated": "2026-12-17T10:58:51.923546+00:00"
  },
  "tip": {
   "tag": "reselling",
-  "text": "Sell in Latvian and English. A two-language description reaches both local and EU buyers."
+  "text": "Check cross-border shipping options for Lithuania and Estonia. Baltic buyers often pay more."
  },
  "sources_ok": 60,
  "sources_failed": [
-  "Google News · Vinted (EU)"
+  "Matt Wolfe (YouTube)"
  ],
  "week": [
+  {
+   "date": "2026-12-17",
+   "picks": [
+    {
+     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+     "source": "Google DeepMind",
+     "category": "ai",
+     "why": "In 3 sources",
+     "llm": "Gemini"
+    },
+    {
+     "title": "Opensky – Open-source alternative to OpenAI Skydive",
+     "url": "https://github.com/saadkamal/opensky",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "GPT"
+    },
+    {
+     "title": "Enterprise teams now support up to 15,000 members",
+     "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+     "source": "GitHub Changelog · Copilot",
+     "category": "code",
+     "why": "In 2 sources"
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "picks": [
@@ -208,34 +243,6 @@
     {
      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-     "source": "GitHub Changelog · Copilot",
-     "category": "code",
-     "why": "In 2 sources"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "picks": [
-    {
-     "title": "Try your Google AI Ultra plan in eligible coding agents",
-     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-     "source": "Google AI Blog",
-     "category": "ai",
-     "why": "In 3 sources",
-     "llm": "Gemini"
-    },
-    {
-     "title": "Gemini Transcribe 1",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-     "source": "Hacker News",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "Gemini"
-    },
-    {
-     "title": "Severity filters for GitHub Copilot code review",
-     "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
      "source": "GitHub Changelog · Copilot",
      "category": "code",
      "why": "In 2 sources"

@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-17",
+ "updated": "2026-12-17T10:58:31.733395+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "057414f2b5dcbfa7",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-16T20:03:38+00:00",
+   "why": "In 3 sources",
+   "score": 17.0,
+   "also_in": [
+    "Hacker News",
+    "blog.google (via Google News)"
+   ],
+   "hn_points": 322,
+   "hn_url": "https://news.ycombinator.com/item?id=50925298"
+  },
+  {
+   "id": "07fc61cf5d9f9304",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-16T15:19:06+00:00",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "MLQ.ai (via Google News)"
+   ],
+   "hn_points": 526,
+   "hn_url": "https://news.ycombinator.com/item?id=50920909",
+   "kind": "hn"
+  },
+  {
+   "id": "8024999d41d015ed",
+   "title": "Enterprise teams now support up to 15,000 members",
+   "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-16T21:24:56+00:00",
+   "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams.",
+   "why": "In 2 sources",
+   "score": 11.0,
+   "also_in": [
+    "The GitHub Blog (via Google News)"
+   ]
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 45402.0,
+    "change_24h": 3.9
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1423.04,
+    "change_24h": 4.1
+   },
+   {
+    "symbol": "SOL",
+    "usd": 56.76,
+    "change_24h": 2.77
+   }
+  ],
+  "updated": "2026-12-17T10:58:51.923546+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Check cross-border shipping options for Lithuania and Estonia. Baltic buyers often pay more."
+ },
+ "sources_ok": 60,
+ "sources_failed": [
+  "Matt Wolfe (YouTube)"
+ ]
+}
