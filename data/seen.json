@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "cfcc7acb02e9ca79": {
-   "date": "2026-11-17",
-   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-   "title": "More ways to move care forward with ChatGPT for Healthcare"
-  },
-  "b0ded74e06b06613": {
-   "date": "2026-11-17",
-   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-   "title": "Advancing computer-use agents for healthcare teams"
-  },
-  "4b8c3044ce82856f": {
-   "date": "2026-11-17",
-   "url": "https://github.blog/changelog/2026-11-16-control-where-github-copilot-customizations-come-from",
-   "title": "Control where GitHub Copilot customizations come from"
-  },
   "549a77347d5e1e5f": {
    "date": "2026-11-18",
    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -450,6 +435,21 @@
    "date": "2026-12-17",
    "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
    "title": "Enterprise teams now support up to 15,000 members"
+  },
+  "329aa057841bfb64": {
+   "date": "2026-12-18",
+   "url": "https://mistral.ai/news/mistral-5",
+   "title": "Mistral 5. Nano and Flash"
+  },
+  "6ec8930205f52395": {
+   "date": "2026-12-18",
+   "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+   "title": "GitHub Copilot app versions now available in the usage metrics API"
+  },
+  "c44c5779ec12b7ad": {
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iU2J2SkZDdkZ0NjFYZE1OVTFZYVpab1VTNFBfRGdmZFF4enVnTDZCR0I1eldGdVZlSkZLRHkzR0dyLUtnSUxTSjE0T1dTSXVLRUxINGlOVUU0NnZQNVJPMDhEd2JRNkgzZWlxZG5DNXZzVDl5?oc=5",
+   "title": "Mistral AI releases NemoChonk Nano and Flash open-weight models via magnet links"
   }
  }
 }

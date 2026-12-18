@@ -1,54 +1,68 @@
 {
- "date": "2026-12-17",
- "updated": "2026-12-17T10:58:31.733395+00:00",
+ "date": "2026-12-18",
+ "updated": "2026-12-18T10:34:40.528080+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "057414f2b5dcbfa7",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "source": "Google DeepMind",
+   "id": "329aa057841bfb64",
+   "title": "Mistral 5. Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "source": "Mistral AI",
    "category": "ai",
-   "llm": "Gemini",
-   "published": "2026-12-16T20:03:38+00:00",
-   "why": "In 3 sources",
-   "score": 17.0,
+   "llm": "Mistral",
+   "published": "2026-12-17T12:00:06+00:00",
+   "why": "In 20 sources",
+   "score": 37.0,
    "also_in": [
     "Hacker News",
-    "blog.google (via Google News)"
+    "Mistral AI (via Google News)",
+    "Startup Fortune (via Google News)",
+    "MarkTechPost (via Google News)",
+    "SiliconANGLE (via Google News)",
+    "VentureBeat (via Google News)",
+    "Techzine Global (via Google News)",
+    "The Indian Express (via Google News)",
+    "NewsCord (via Google News)",
+    "The Defiant (via Google News)",
+    "CXO Digitalpulse (via Google News)",
+    "FoneArena.com (via Google News)",
+    "Meteora Web (via Google News)",
+    "Crypto Briefing (via Google News)",
+    "OrcaRouter (via Google News)",
+    "KarloBag.eu (via Google News)",
+    "MLQ.ai (via Google News)",
+    "Pasquale Pillitteri (via Google News)",
+    "explainx.ai (via Google News)"
    ],
-   "hn_points": 322,
-   "hn_url": "https://news.ycombinator.com/item?id=50925298"
+   "hn_points": 1380,
+   "hn_url": "https://news.ycombinator.com/item?id=50940325"
   },
   {
-   "id": "07fc61cf5d9f9304",
-   "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "url": "https://github.com/saadkamal/opensky",
-   "source": "Hacker News",
-   "category": "ai",
-   "llm": "GPT",
-   "published": "2026-12-16T15:19:06+00:00",
+   "id": "6ec8930205f52395",
+   "title": "GitHub Copilot app versions now available in the usage metrics API",
+   "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-18T00:46:43+00:00",
+   "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.",
    "why": "In 2 sources",
    "score": 14.0,
    "also_in": [
-    "MLQ.ai (via Google News)"
-   ],
-   "hn_points": 526,
-   "hn_url": "https://news.ycombinator.com/item?id=50920909",
-   "kind": "hn"
+    "The GitHub Blog (via Google News)"
+   ]
   },
   {
-   "id": "8024999d41d015ed",
-   "title": "Enterprise teams now support up to 15,000 members",
-   "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
-   "source": "GitHub Changelog · Copilot",
-   "category": "code",
-   "published": "2026-12-16T21:24:56+00:00",
-   "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams.",
+   "id": "c44c5779ec12b7ad",
+   "title": "Mistral AI releases NemoChonk Nano and Flash open-weight models via magnet links",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iU2J2SkZDdkZ0NjFYZE1OVTFZYVpab1VTNFBfRGdmZFF4enVnTDZCR0I1eldGdVZlSkZLRHkzR0dyLUtnSUxTSjE0T1dTSXVLRUxINGlOVUU0NnZQNVJPMDhEd2JRNkgzZWlxZG5DNXZzVDl5?oc=5",
+   "source": "Crypto Briefing (via Google News)",
+   "category": "ai",
+   "llm": "Mistral",
+   "published": "2026-12-17T16:16:06+00:00",
    "why": "In 2 sources",
-   "score": 11.0,
+   "score": 14.0,
    "also_in": [
-    "The GitHub Blog (via Google News)"
+    "TestingCatalog AI News (via Google News)"
    ]
   }
  ],
@@ -56,31 +70,57 @@
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 45402.0,
-    "change_24h": 3.9
+    "usd": 44235.0,
+    "change_24h": -2.97
    },
    {
     "symbol": "ETH",
-    "usd": 1423.04,
-    "change_24h": 4.1
+    "usd": 1423.39,
+    "change_24h": -0.06
    },
    {
     "symbol": "SOL",
-    "usd": 56.76,
-    "change_24h": 2.77
+    "usd": 54.94,
+    "change_24h": -3.8
    }
   ],
-  "updated": "2026-12-17T10:58:51.923546+00:00"
+  "updated": "2026-12-18T10:34:59.277043+00:00"
  },
  "tip": {
   "tag": "reselling",
-  "text": "Check cross-border shipping options for Lithuania and Estonia. Baltic buyers often pay more."
+  "text": "Source stock at second-hand kilo shops and end-of-season sales, then list within a week."
  },
- "sources_ok": 60,
- "sources_failed": [
-  "Matt Wolfe (YouTube)"
- ],
+ "sources_ok": 61,
+ "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-18",
+   "picks": [
+    {
+     "title": "Mistral 5. Nano and Flash",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "source": "Mistral AI",
+     "category": "ai",
+     "why": "In 20 sources",
+     "llm": "Mistral"
+    },
+    {
+     "title": "GitHub Copilot app versions now available in the usage metrics API",
+     "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+     "source": "GitHub Changelog · Copilot",
+     "category": "code",
+     "why": "In 2 sources"
+    },
+    {
+     "title": "Mistral AI releases NemoChonk Nano and Flash open-weight models via magnet links",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iU2J2SkZDdkZ0NjFYZE1OVTFZYVpab1VTNFBfRGdmZFF4enVnTDZCR0I1eldGdVZlSkZLRHkzR0dyLUtnSUxTSjE0T1dTSXVLRUxINGlOVUU0NnZQNVJPMDhEd2JRNkgzZWlxZG5DNXZzVDl5?oc=5",
+     "source": "Crypto Briefing (via Google News)",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "Mistral"
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "picks": [
@@ -218,34 +258,6 @@
      "category": "ai",
      "why": "In 2 sources",
      "llm": "GPT"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "picks": [
-    {
-     "title": "Introducing GPT‑6.3 Astra",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-     "source": "OpenAI News",
-     "category": "ai",
-     "why": "In 6 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5",
-     "source": "VentureBeat (via Google News)",
-     "category": "ai",
-     "why": "In 5 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-     "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-     "source": "GitHub Changelog · Copilot",
-     "category": "code",
-     "why": "In 2 sources"
     }
    ]
   }

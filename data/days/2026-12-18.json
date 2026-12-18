@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-18",
+ "updated": "2026-12-18T10:34:40.528080+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "329aa057841bfb64",
+   "title": "Mistral 5. Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "source": "Mistral AI",
+   "category": "ai",
+   "llm": "Mistral",
+   "published": "2026-12-17T12:00:06+00:00",
+   "why": "In 20 sources",
+   "score": 37.0,
+   "also_in": [
+    "Hacker News",
+    "Mistral AI (via Google News)",
+    "Startup Fortune (via Google News)",
+    "MarkTechPost (via Google News)",
+    "SiliconANGLE (via Google News)",
+    "VentureBeat (via Google News)",
+    "Techzine Global (via Google News)",
+    "The Indian Express (via Google News)",
+    "NewsCord (via Google News)",
+    "The Defiant (via Google News)",
+    "CXO Digitalpulse (via Google News)",
+    "FoneArena.com (via Google News)",
+    "Meteora Web (via Google News)",
+    "Crypto Briefing (via Google News)",
+    "OrcaRouter (via Google News)",
+    "KarloBag.eu (via Google News)",
+    "MLQ.ai (via Google News)",
+    "Pasquale Pillitteri (via Google News)",
+    "explainx.ai (via Google News)"
+   ],
+   "hn_points": 1380,
+   "hn_url": "https://news.ycombinator.com/item?id=50940325"
+  },
+  {
+   "id": "6ec8930205f52395",
+   "title": "GitHub Copilot app versions now available in the usage metrics API",
+   "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-18T00:46:43+00:00",
+   "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "The GitHub Blog (via Google News)"
+   ]
+  },
+  {
+   "id": "c44c5779ec12b7ad",
+   "title": "Mistral AI releases NemoChonk Nano and Flash open-weight models via magnet links",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iU2J2SkZDdkZ0NjFYZE1OVTFZYVpab1VTNFBfRGdmZFF4enVnTDZCR0I1eldGdVZlSkZLRHkzR0dyLUtnSUxTSjE0T1dTSXVLRUxINGlOVUU0NnZQNVJPMDhEd2JRNkgzZWlxZG5DNXZzVDl5?oc=5",
+   "source": "Crypto Briefing (via Google News)",
+   "category": "ai",
+   "llm": "Mistral",
+   "published": "2026-12-17T16:16:06+00:00",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "TestingCatalog AI News (via Google News)"
+   ]
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 44235.0,
+    "change_24h": -2.97
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1423.39,
+    "change_24h": -0.06
+   },
+   {
+    "symbol": "SOL",
+    "usd": 54.94,
+    "change_24h": -3.8
+   }
+  ],
+  "updated": "2026-12-18T10:34:59.277043+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Source stock at second-hand kilo shops and end-of-season sales, then list within a week."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}
