@@ -1,50 +1,36 @@
 {
- "date": "2026-12-18",
- "updated": "2026-12-18T10:34:40.528080+00:00",
+ "date": "2026-12-19",
+ "updated": "2026-12-19T10:03:31.177212+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "329aa057841bfb64",
-   "title": "Mistral 5. Nano and Flash",
-   "url": "https://mistral.ai/news/mistral-5/",
-   "source": "Mistral AI",
+   "id": "3aeade938fbaf241",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI News",
    "category": "ai",
-   "llm": "Mistral",
-   "published": "2026-12-17T12:00:06+00:00",
-   "why": "In 20 sources",
-   "score": 37.0,
+   "llm": "GPT",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "why": "In 5 sources",
+   "score": 23.0,
    "also_in": [
     "Hacker News",
-    "Mistral AI (via Google News)",
-    "Startup Fortune (via Google News)",
-    "MarkTechPost (via Google News)",
-    "SiliconANGLE (via Google News)",
-    "VentureBeat (via Google News)",
-    "Techzine Global (via Google News)",
-    "The Indian Express (via Google News)",
-    "NewsCord (via Google News)",
-    "The Defiant (via Google News)",
-    "CXO Digitalpulse (via Google News)",
-    "FoneArena.com (via Google News)",
-    "Meteora Web (via Google News)",
-    "Crypto Briefing (via Google News)",
-    "OrcaRouter (via Google News)",
-    "KarloBag.eu (via Google News)",
-    "MLQ.ai (via Google News)",
-    "Pasquale Pillitteri (via Google News)",
-    "explainx.ai (via Google News)"
+    "OpenAI (via Google News)",
+    "TestingCatalog AI News (via Google News)",
+    "TradingView (via Google News)"
    ],
-   "hn_points": 1380,
-   "hn_url": "https://news.ycombinator.com/item?id=50940325"
+   "hn_points": 440,
+   "hn_url": "https://news.ycombinator.com/item?id=50953208"
   },
   {
-   "id": "6ec8930205f52395",
-   "title": "GitHub Copilot app versions now available in the usage metrics API",
-   "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+   "id": "5fcd222e15122e9d",
+   "title": "Gemini Helium in GitHub Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
    "source": "GitHub Changelog · Copilot",
    "category": "code",
-   "published": "2026-12-18T00:46:43+00:00",
-   "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.",
+   "published": "2026-12-18T18:58:43+00:00",
+   "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool…",
    "why": "In 2 sources",
    "score": 14.0,
    "also_in": [
@@ -52,17 +38,32 @@
    ]
   },
   {
-   "id": "c44c5779ec12b7ad",
-   "title": "Mistral AI releases NemoChonk Nano and Flash open-weight models via magnet links",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iU2J2SkZDdkZ0NjFYZE1OVTFZYVpab1VTNFBfRGdmZFF4enVnTDZCR0I1eldGdVZlSkZLRHkzR0dyLUtnSUxTSjE0T1dTSXVLRUxINGlOVUU0NnZQNVJPMDhEd2JRNkgzZWlxZG5DNXZzVDl5?oc=5",
-   "source": "Crypto Briefing (via Google News)",
+   "id": "d0c14dbf5a76a849",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "source": "OpenAI News",
    "category": "ai",
-   "llm": "Mistral",
-   "published": "2026-12-17T16:16:06+00:00",
+   "llm": "GPT",
+   "published": "2026-12-18T00:00:00+00:00",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
    "why": "In 2 sources",
    "score": 14.0,
    "also_in": [
-    "TestingCatalog AI News (via Google News)"
+    "OpenAI (via Google News)"
+   ]
+  },
+  {
+   "id": "dbcf50ad338d36a6",
+   "title": "Separate policy for Copilot in GitHub Mobile",
+   "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-18T13:32:36+00:00",
+   "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "The GitHub Blog (via Google News)"
    ]
   }
  ],
@@ -70,29 +71,64 @@
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 44235.0,
-    "change_24h": -2.97
+    "usd": 46992.0,
+    "change_24h": 6.02
    },
    {
     "symbol": "ETH",
-    "usd": 1423.39,
-    "change_24h": -0.06
+    "usd": 1565.33,
+    "change_24h": 9.86
    },
    {
     "symbol": "SOL",
-    "usd": 54.94,
-    "change_24h": -3.8
+    "usd": 60.12,
+    "change_24h": 9.41
    }
   ],
-  "updated": "2026-12-18T10:34:59.277043+00:00"
+  "updated": "2026-12-19T10:03:51.108561+00:00"
  },
  "tip": {
   "tag": "reselling",
-  "text": "Source stock at second-hand kilo shops and end-of-season sales, then list within a week."
+  "text": "Keep a simple spreadsheet: buy price, sale price, fees, shipping. Profit per item, not revenue, decides what to source next."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-19",
+   "picks": [
+    {
+     "title": "Introducing GPT-Live-1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2",
+     "source": "OpenAI News",
+     "category": "ai",
+     "why": "In 5 sources",
+     "llm": "GPT"
+    },
+    {
+     "title": "Gemini Helium in GitHub Copilot",
+     "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+     "source": "GitHub Changelog · Copilot",
+     "category": "code",
+     "why": "In 2 sources"
+    },
+    {
+     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+     "url": "https://openai.com/business/customer-stories/qodo",
+     "source": "OpenAI News",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "GPT"
+    },
+    {
+     "title": "Separate policy for Copilot in GitHub Mobile",
+     "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+     "source": "GitHub Changelog · Copilot",
+     "category": "code",
+     "why": "In 2 sources"
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "picks": [
@@ -227,34 +263,6 @@
      "title": "From Broadcom’s AI Surge to OpenAI’s GPT-6.3 and More: This Week in Tech",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0FfSFdNU2JkRFlrYVRLRDZ0dkRIUlhpclRKbHV2b1Z2MkNsMG44X1VTdmdBbzJ0SkZQUFBOQ2YzNVJiZlVDUnFxdGZ6bFBqQ1ozWG9pWHhGb3JEeVVPbWpnV1d6TUJOa1gtdmpkX1MzSG1pOTJPWktiUWVIdGptZERYazg1V3JKMHlfa3ZtbU9ZZw?oc=5",
      "source": "Benzinga (via Google News)",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "GPT"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "picks": [
-    {
-     "title": "GPT-6.3 Astra in GitHub Copilot",
-     "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-     "source": "GitHub Changelog · Copilot",
-     "category": "code",
-     "why": "In 3 sources"
-    },
-    {
-     "title": "OpenAI launches new flagship model GPT-6.3 Astra",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
-     "source": "Fortune (via Google News)",
-     "category": "ai",
-     "why": "In 4 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "Audio and Video Understanding in GPT-6.3 Astra",
-     "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
-     "source": "OpenAI (YouTube)",
      "category": "ai",
      "why": "In 2 sources",
      "llm": "GPT"

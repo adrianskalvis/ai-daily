@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-19",
+ "updated": "2026-12-19T10:03:31.177212+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "3aeade938fbaf241",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "why": "In 5 sources",
+   "score": 23.0,
+   "also_in": [
+    "Hacker News",
+    "OpenAI (via Google News)",
+    "TestingCatalog AI News (via Google News)",
+    "TradingView (via Google News)"
+   ],
+   "hn_points": 440,
+   "hn_url": "https://news.ycombinator.com/item?id=50953208"
+  },
+  {
+   "id": "5fcd222e15122e9d",
+   "title": "Gemini Helium in GitHub Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-18T18:58:43+00:00",
+   "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool…",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "The GitHub Blog (via Google News)"
+   ]
+  },
+  {
+   "id": "d0c14dbf5a76a849",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-18T00:00:00+00:00",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "OpenAI (via Google News)"
+   ]
+  },
+  {
+   "id": "dbcf50ad338d36a6",
+   "title": "Separate policy for Copilot in GitHub Mobile",
+   "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-18T13:32:36+00:00",
+   "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "The GitHub Blog (via Google News)"
+   ]
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 46992.0,
+    "change_24h": 6.02
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1565.33,
+    "change_24h": 9.86
+   },
+   {
+    "symbol": "SOL",
+    "usd": 60.12,
+    "change_24h": 9.41
+   }
+  ],
+  "updated": "2026-12-19T10:03:51.108561+00:00"
+ },
+ "tip": {
+  "tag": "reselling",
+  "text": "Keep a simple spreadsheet: buy price, sale price, fees, shipping. Profit per item, not revenue, decides what to source next."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}

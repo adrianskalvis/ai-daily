@@ -1,26 +1,6 @@
 {
  "version": 1,
  "items": {
-  "549a77347d5e1e5f": {
-   "date": "2026-11-18",
-   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-   "title": "Introducing GPT-6.2 Astra and Sol"
-  },
-  "96ff71f54c6e7b4d": {
-   "date": "2026-11-18",
-   "url": "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available",
-   "title": "OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now available"
-  },
-  "c6c361c53bc4ce2d": {
-   "date": "2026-11-18",
-   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "title": "Introducing ChatGPT for Sales"
-  },
-  "0fb6d41b1c23d94f": {
-   "date": "2026-11-18",
-   "url": "https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases",
-   "title": "GitHub Copilot app, Microsoft Ignite releases"
-  },
   "b2c084a412751371": {
    "date": "2026-11-19",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
@@ -450,6 +430,26 @@
    "date": "2026-12-18",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iU2J2SkZDdkZ0NjFYZE1OVTFZYVpab1VTNFBfRGdmZFF4enVnTDZCR0I1eldGdVZlSkZLRHkzR0dyLUtnSUxTSjE0T1dTSXVLRUxINGlOVUU0NnZQNVJPMDhEd2JRNkgzZWlxZG5DNXZzVDl5?oc=5",
    "title": "Mistral AI releases NemoChonk Nano and Flash open-weight models via magnet links"
+  },
+  "3aeade938fbaf241": {
+   "date": "2026-12-19",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video"
+  },
+  "5fcd222e15122e9d": {
+   "date": "2026-12-19",
+   "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
+   "title": "Gemini Helium in GitHub Copilot"
+  },
+  "d0c14dbf5a76a849": {
+   "date": "2026-12-19",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
+  },
+  "dbcf50ad338d36a6": {
+   "date": "2026-12-19",
+   "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+   "title": "Separate policy for Copilot in GitHub Mobile"
   }
  }
 }
