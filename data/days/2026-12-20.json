@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-20",
+ "updated": "2026-12-20T10:09:45.773026+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "d608a5b0482f64b6",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Claude",
+   "published": "2026-12-19T16:14:51+00:00",
+   "why": "In 2 sources",
+   "score": 15.5,
+   "also_in": [
+    "explainx.ai (via Google News)"
+   ],
+   "hn_points": 1906,
+   "hn_url": "https://news.ycombinator.com/item?id=50966598",
+   "kind": "hn"
+  },
+  {
+   "id": "f04e2ef8f6ac1a73",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWRFcFljZW9XR3hHczZzQWR6NlMxWmZWbHZNMTQxSkdXdEZoV0p6Mk52aVc4M3c3SGs0a1g2eVBUb19KNjlLcVpqZXBvTFVJNmFlT0l5cmxLX3VPY0c5ZnFwczBQZldLYWcyMXZZRW1aQjJkcmxWcXF1VFE4eHYzTE9DeFBrWGlHQk05M1FIb00yWUxRekxnLVhLUTJYckNJWFY3Z2xtMHJuQThTTW1tVXZ2VdIBuAFBVV95cUxQZ19UMXU5eEpPY0pXVWZfYkhHblg4XzNNS0NRbzN5QUM3ZFpENEMyejR2YnJMeFlFMThfNnRMWjhLODVKRklJV0JuU1Q3b0E1UjA3TmJwREt2RlVYZjlGdlFUbllfNzI5SkQ0ZFl0d3N0WFBZRm1heWU1eE1TcWVQeUx0bGM3MERrMnRTb1B6MVpKSUFEMWRSVVY4RjFHOWt3bEJia01VbkdNZjQwTUU2bF85dnFaOGZS?oc=5",
+   "source": "BleepingComputer (via Google News)",
+   "category": "code",
+   "published": "2026-12-19T15:26:32+00:00",
+   "why": "In 5 sources",
+   "score": 10.0,
+   "also_in": [
+    "AI Weekly (via Google News)",
+    "TechGig (via Google News)",
+    "MLQ.ai (via Google News)",
+    "ShiftDelete.Net (via Google News)"
+   ]
+  },
+  {
+   "id": "51792dbb71571bf7",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "source": "Hacker News",
+   "category": "code",
+   "published": "2026-12-19T16:58:16+00:00",
+   "why": "HN 104 points",
+   "score": 9.08,
+   "hn_points": 104,
+   "hn_url": "https://news.ycombinator.com/item?id=50967147",
+   "kind": "hn"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 46426.0,
+    "change_24h": -1.21
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1548.95,
+    "change_24h": -1.14
+   },
+   {
+    "symbol": "SOL",
+    "usd": 59.61,
+    "change_24h": -0.81
+   }
+  ],
+  "updated": "2026-12-20T10:10:00.792770+00:00"
+ },
+ "tip": {
+  "tag": "coding",
+  "text": "Commit small, commit often. A ten-line commit is easy to review and easy to revert."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}

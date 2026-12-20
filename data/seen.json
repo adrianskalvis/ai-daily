@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "b2c084a412751371": {
-   "date": "2026-11-19",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-   "title": "Gemini 4 Neon"
-  },
-  "50e3ea47cbae988d": {
-   "date": "2026-11-19",
-   "url": "https://deepmind.google/blog/genie-4-is-now-available",
-   "title": "Genie 4 is now available"
-  },
-  "dbf7233003822774": {
-   "date": "2026-11-19",
-   "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg",
-   "title": "AI agents ask better questions than KPMG accountants in audit trial"
-  },
   "b00f82b6db94c2e5": {
    "date": "2026-11-20",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
@@ -450,6 +435,21 @@
    "date": "2026-12-19",
    "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
    "title": "Separate policy for Copilot in GitHub Mobile"
+  },
+  "d608a5b0482f64b6": {
+   "date": "2026-12-20",
+   "url": "https://github.com/the-shop/mitnc",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)"
+  },
+  "f04e2ef8f6ac1a73": {
+   "date": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWRFcFljZW9XR3hHczZzQWR6NlMxWmZWbHZNMTQxSkdXdEZoV0p6Mk52aVc4M3c3SGs0a1g2eVBUb19KNjlLcVpqZXBvTFVJNmFlT0l5cmxLX3VPY0c5ZnFwczBQZldLYWcyMXZZRW1aQjJkcmxWcXF1VFE4eHYzTE9DeFBrWGlHQk05M1FIb00yWUxRekxnLVhLUTJYckNJWFY3Z2xtMHJuQThTTW1tVXZ2VdIBuAFBVV95cUxQZ19UMXU5eEpPY0pXVWZfYkhHblg4XzNNS0NRbzN5QUM3ZFpENEMyejR2YnJMeFlFMThfNnRMWjhLODVKRklJV0JuU1Q3b0E1UjA3TmJwREt2RlVYZjlGdlFUbllfNzI5SkQ0ZFl0d3N0WFBZRm1heWU1eE1TcWVQeUx0bGM3MERrMnRTb1B6MVpKSUFEMWRSVVY4RjFHOWt3bEJia01VbkdNZjQwTUU2bF85dnFaOGZS?oc=5",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware"
+  },
+  "51792dbb71571bf7": {
+   "date": "2026-12-20",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "title": "Google releases an open-source tool that reduces coding agent token usage"
   }
  }
 }

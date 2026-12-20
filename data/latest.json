@@ -1,99 +1,109 @@
 {
- "date": "2026-12-19",
- "updated": "2026-12-19T10:03:31.177212+00:00",
+ "date": "2026-12-20",
+ "updated": "2026-12-20T10:09:45.773026+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "3aeade938fbaf241",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "source": "OpenAI News",
+   "id": "d608a5b0482f64b6",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "source": "Hacker News",
    "category": "ai",
-   "llm": "GPT",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "why": "In 5 sources",
-   "score": 23.0,
+   "llm": "Claude",
+   "published": "2026-12-19T16:14:51+00:00",
+   "why": "In 2 sources",
+   "score": 15.5,
    "also_in": [
-    "Hacker News",
-    "OpenAI (via Google News)",
-    "TestingCatalog AI News (via Google News)",
-    "TradingView (via Google News)"
+    "explainx.ai (via Google News)"
    ],
-   "hn_points": 440,
-   "hn_url": "https://news.ycombinator.com/item?id=50953208"
+   "hn_points": 1906,
+   "hn_url": "https://news.ycombinator.com/item?id=50966598",
+   "kind": "hn"
   },
   {
-   "id": "5fcd222e15122e9d",
-   "title": "Gemini Helium in GitHub Copilot",
-   "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-   "source": "GitHub Changelog · Copilot",
+   "id": "f04e2ef8f6ac1a73",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWRFcFljZW9XR3hHczZzQWR6NlMxWmZWbHZNMTQxSkdXdEZoV0p6Mk52aVc4M3c3SGs0a1g2eVBUb19KNjlLcVpqZXBvTFVJNmFlT0l5cmxLX3VPY0c5ZnFwczBQZldLYWcyMXZZRW1aQjJkcmxWcXF1VFE4eHYzTE9DeFBrWGlHQk05M1FIb00yWUxRekxnLVhLUTJYckNJWFY3Z2xtMHJuQThTTW1tVXZ2VdIBuAFBVV95cUxQZ19UMXU5eEpPY0pXVWZfYkhHblg4XzNNS0NRbzN5QUM3ZFpENEMyejR2YnJMeFlFMThfNnRMWjhLODVKRklJV0JuU1Q3b0E1UjA3TmJwREt2RlVYZjlGdlFUbllfNzI5SkQ0ZFl0d3N0WFBZRm1heWU1eE1TcWVQeUx0bGM3MERrMnRTb1B6MVpKSUFEMWRSVVY4RjFHOWt3bEJia01VbkdNZjQwTUU2bF85dnFaOGZS?oc=5",
+   "source": "BleepingComputer (via Google News)",
    "category": "code",
-   "published": "2026-12-18T18:58:43+00:00",
-   "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool…",
-   "why": "In 2 sources",
-   "score": 14.0,
+   "published": "2026-12-19T15:26:32+00:00",
+   "why": "In 5 sources",
+   "score": 10.0,
    "also_in": [
-    "The GitHub Blog (via Google News)"
+    "AI Weekly (via Google News)",
+    "TechGig (via Google News)",
+    "MLQ.ai (via Google News)",
+    "ShiftDelete.Net (via Google News)"
    ]
   },
   {
-   "id": "d0c14dbf5a76a849",
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "url": "https://openai.com/business/customer-stories/qodo",
-   "source": "OpenAI News",
-   "category": "ai",
-   "llm": "GPT",
-   "published": "2026-12-18T00:00:00+00:00",
-   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "why": "In 2 sources",
-   "score": 14.0,
-   "also_in": [
-    "OpenAI (via Google News)"
-   ]
-  },
-  {
-   "id": "dbcf50ad338d36a6",
-   "title": "Separate policy for Copilot in GitHub Mobile",
-   "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-   "source": "GitHub Changelog · Copilot",
+   "id": "51792dbb71571bf7",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "source": "Hacker News",
    "category": "code",
-   "published": "2026-12-18T13:32:36+00:00",
-   "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.",
-   "why": "In 2 sources",
-   "score": 14.0,
-   "also_in": [
-    "The GitHub Blog (via Google News)"
-   ]
+   "published": "2026-12-19T16:58:16+00:00",
+   "why": "HN 104 points",
+   "score": 9.08,
+   "hn_points": 104,
+   "hn_url": "https://news.ycombinator.com/item?id=50967147",
+   "kind": "hn"
   }
  ],
  "crypto": {
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 46992.0,
-    "change_24h": 6.02
+    "usd": 46426.0,
+    "change_24h": -1.21
    },
    {
     "symbol": "ETH",
-    "usd": 1565.33,
-    "change_24h": 9.86
+    "usd": 1548.95,
+    "change_24h": -1.14
    },
    {
     "symbol": "SOL",
-    "usd": 60.12,
-    "change_24h": 9.41
+    "usd": 59.61,
+    "change_24h": -0.81
    }
   ],
-  "updated": "2026-12-19T10:03:51.108561+00:00"
+  "updated": "2026-12-20T10:10:00.792770+00:00"
  },
  "tip": {
-  "tag": "reselling",
-  "text": "Keep a simple spreadsheet: buy price, sale price, fees, shipping. Profit per item, not revenue, decides what to source next."
+  "tag": "coding",
+  "text": "Commit small, commit often. A ten-line commit is easy to review and easy to revert."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-20",
+   "picks": [
+    {
+     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+     "url": "https://github.com/the-shop/mitnc",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "Claude"
+    },
+    {
+     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWRFcFljZW9XR3hHczZzQWR6NlMxWmZWbHZNMTQxSkdXdEZoV0p6Mk52aVc4M3c3SGs0a1g2eVBUb19KNjlLcVpqZXBvTFVJNmFlT0l5cmxLX3VPY0c5ZnFwczBQZldLYWcyMXZZRW1aQjJkcmxWcXF1VFE4eHYzTE9DeFBrWGlHQk05M1FIb00yWUxRekxnLVhLUTJYckNJWFY3Z2xtMHJuQThTTW1tVXZ2VdIBuAFBVV95cUxQZ19UMXU5eEpPY0pXVWZfYkhHblg4XzNNS0NRbzN5QUM3ZFpENEMyejR2YnJMeFlFMThfNnRMWjhLODVKRklJV0JuU1Q3b0E1UjA3TmJwREt2RlVYZjlGdlFUbllfNzI5SkQ0ZFl0d3N0WFBZRm1heWU1eE1TcWVQeUx0bGM3MERrMnRTb1B6MVpKSUFEMWRSVVY4RjFHOWt3bEJia01VbkdNZjQwTUU2bF85dnFaOGZS?oc=5",
+     "source": "BleepingComputer (via Google News)",
+     "category": "code",
+     "why": "In 5 sources"
+    },
+    {
+     "title": "Google releases an open-source tool that reduces coding agent token usage",
+     "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+     "source": "Hacker News",
+     "category": "code",
+     "why": "HN 104 points"
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "picks": [
@@ -238,34 +248,6 @@
      "source": "Hacker News",
      "category": "code",
      "why": "HN 240 points"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "picks": [
-    {
-     "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IWmt2Z3FVNTFqSURxc1JYWHlsMHJzZzdCeFFxUm84NGhpQmZnbk5jWWxlSElad2Q4SEptX1VreGpUTlVvVHhmNENUVGhBVlU4cFFJd1hvQWNhWGxoMGVpeHoyWlZQM1RmSHNFbEJralpWaVhtb1F0ddIBeEFVX3lxTE1IWmt2Z3FVNTFqSURxc1JYWHlsMHJzZzdCeFFxUm84NGhpQmZnbk5jWWxlSElad2Q4SEptX1VreGpUTlVvVHhmNENUVGhBVlU4cFFJd1hvQWNhWGxoMGVpeHoyWlZQM1RmSHNFbEJralpWaVhtb1F0dQ?oc=5",
-     "source": "MarkTechPost (via Google News)",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "Decision models in GitHub Copilot",
-     "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-     "source": "GitHub Changelog · Copilot",
-     "category": "code",
-     "why": "In 2 sources"
-    },
-    {
-     "title": "From Broadcom’s AI Surge to OpenAI’s GPT-6.3 and More: This Week in Tech",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0FfSFdNU2JkRFlrYVRLRDZ0dkRIUlhpclRKbHV2b1Z2MkNsMG44X1VTdmdBbzJ0SkZQUFBOQ2YzNVJiZlVDUnFxdGZ6bFBqQ1ozWG9pWHhGb3JEeVVPbWpnV1d6TUJOa1gtdmpkX1MzSG1pOTJPWktiUWVIdGptZERYazg1V3JKMHlfa3ZtbU9ZZw?oc=5",
-     "source": "Benzinga (via Google News)",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "GPT"
     }
    ]
   }
