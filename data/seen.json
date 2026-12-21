@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "b00f82b6db94c2e5": {
-   "date": "2026-11-20",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-   "title": "Introducing Tool Retrieval in the Gemini API"
-  },
-  "7cb686c154d87630": {
-   "date": "2026-11-20",
-   "url": "https://coindesk.com/daybook-us/2026/11/19/bitcoin-etf-outflows-show-waning-crypto-appetite-ahead-of-anthropic-s-nasdaq-debut",
-   "title": "Bitcoin ETF outflows show waning crypto appetite ahead of Anthropic's Nasdaq debut"
-  },
-  "6687f7be62c34e4a": {
-   "date": "2026-11-20",
-   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast"
-  },
   "fda5004e845ff961": {
    "date": "2026-11-21",
    "url": "https://theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
@@ -450,6 +435,21 @@
    "date": "2026-12-20",
    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
    "title": "Google releases an open-source tool that reduces coding agent token usage"
+  },
+  "8731cce7d1a86924": {
+   "date": "2026-12-21",
+   "url": "https://youtube.com/watch?v=OA4coY6IbQ4",
+   "title": "Introducing Skydive"
+  },
+  "37d1b9ffbd6dfd65": {
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5",
+   "title": "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic"
+  },
+  "6d753954580b79a4": {
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlNqN2dad2RDMi1BNGx0N1lTV1poaUZlMVVUTERfeHRmd2lDUW1EeVhQQ3gwOGZaOXNhbWVHT2dYRF9NTkNaLXRjWTZVZXhkZTRRRjB2WlIzcVdaSUZJNnRwcm43THFHUDdpdjVBV2lKOHZYaDNNYjVhdU14UEZpbDJtV1ItcS14ZHVKcA?oc=5",
+   "title": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU"
   }
  }
 }

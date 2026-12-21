@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-21",
+ "updated": "2026-12-21T11:50:42.754996+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "8731cce7d1a86924",
+   "title": "Introducing Skydive",
+   "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+   "source": "OpenAI (YouTube)",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-20T19:55:19+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/OA4coY6IbQ4/hqdefault.jpg",
+   "why": "Official release",
+   "score": 10.0,
+   "kind": "video"
+  },
+  {
+   "id": "37d1b9ffbd6dfd65",
+   "title": "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5",
+   "source": "International Business Times (via Google News)",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-20T12:31:53+00:00",
+   "why": "In 2 sources",
+   "score": 10.0,
+   "also_in": [
+    "International Business Times Australia (via Google News)"
+   ]
+  },
+  {
+   "id": "6d753954580b79a4",
+   "title": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlNqN2dad2RDMi1BNGx0N1lTV1poaUZlMVVUTERfeHRmd2lDUW1EeVhQQ3gwOGZaOXNhbWVHT2dYRF9NTkNaLXRjWTZVZXhkZTRRRjB2WlIzcVdaSUZJNnRwcm43THFHUDdpdjVBV2lKOHZYaDNNYjVhdU14UEZpbDJtV1ItcS14ZHVKcA?oc=5",
+   "source": "AI Weekly (via Google News)",
+   "category": "code",
+   "published": "2026-12-20T19:58:31+00:00",
+   "why": "In 3 sources",
+   "score": 8.0,
+   "also_in": [
+    "Emergent (via Google News)",
+    "explainx.ai (via Google News)"
+   ]
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 45068.0,
+    "change_24h": -3.06
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1493.21,
+    "change_24h": -3.72
+   },
+   {
+    "symbol": "SOL",
+    "usd": 57.85,
+    "change_24h": -3.33
+   }
+  ],
+  "updated": "2026-12-21T11:51:03.606166+00:00"
+ },
+ "tip": {
+  "tag": "coding",
+  "text": "Write the test for the bug before you fix it. The fix then proves itself."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}
