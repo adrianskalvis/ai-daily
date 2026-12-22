@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "fda5004e845ff961": {
-   "date": "2026-11-21",
-   "url": "https://theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-   "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day"
-  },
-  "3ea993db7e3c60d1": {
-   "date": "2026-11-21",
-   "url": "https://openai.com/index/combatting-adversarial-distillation",
-   "title": "Combatting adversarial distillation"
-  },
-  "c4ca83ba5741a42c": {
-   "date": "2026-11-21",
-   "url": "https://signal.org/blog/protecting-your-privacy",
-   "title": "Restricting AI agents in mobile operating systems platforms from capturing data"
-  },
   "38c61351fe0dc3e7": {
    "date": "2026-11-22",
    "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power",
@@ -450,6 +435,26 @@
    "date": "2026-12-21",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlNqN2dad2RDMi1BNGx0N1lTV1poaUZlMVVUTERfeHRmd2lDUW1EeVhQQ3gwOGZaOXNhbWVHT2dYRF9NTkNaLXRjWTZVZXhkZTRRRjB2WlIzcVdaSUZJNnRwcm43THFHUDdpdjVBV2lKOHZYaDNNYjVhdU14UEZpbDJtV1ItcS14ZHVKcA?oc=5",
    "title": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU"
+  },
+  "6c6bf9729b708b2e": {
+   "date": "2026-12-22",
+   "url": "https://openai.com/index/voyager",
+   "title": "Introducing OpenAI Voyager"
+  },
+  "7f261ffd7950021b": {
+   "date": "2026-12-22",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+  },
+  "081a44a659dd0a38": {
+   "date": "2026-12-22",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot"
+  },
+  "c62bdb672c02da7a": {
+   "date": "2026-12-22",
+   "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+   "title": "GPT-Ada is now in private preview for GitHub Copilot"
   }
  }
 }
