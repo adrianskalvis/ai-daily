@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-23",
+ "updated": "2026-12-23T11:29:47.982339+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "89ef39eb0c8b2861",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "source": "Mistral AI",
+   "category": "ai",
+   "llm": "Mistral",
+   "published": "2026-12-22T12:00:42+00:00",
+   "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+   "why": "In 2 sources",
+   "score": 16.0,
+   "also_in": [
+    "Hacker News"
+   ],
+   "hn_points": 1511,
+   "hn_url": "https://news.ycombinator.com/item?id=51008586"
+  },
+  {
+   "id": "cb810989b9de80d5",
+   "title": "Anthropic's Crypto-Notes",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "source": "Hacker News",
+   "category": "crypto",
+   "published": "2026-12-22T19:56:29+00:00",
+   "why": "In 4 sources",
+   "score": 15.08,
+   "also_in": [
+    "CoinDesk (via Google News)",
+    "Startup Fortune (via Google News)",
+    "ClashReport (via Google News)"
+   ],
+   "hn_points": 204,
+   "hn_url": "https://news.ycombinator.com/item?id=51012335",
+   "kind": "hn"
+  },
+  {
+   "id": "aeb6ccc70b9b6bc6",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-22T19:00:00+00:00",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and…",
+   "why": "In 3 sources",
+   "score": 15.0,
+   "also_in": [
+    "OpenAI (via Google News)",
+    "Emergent (via Google News)"
+   ]
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 47150.0,
+    "change_24h": 3.64
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1515.12,
+    "change_24h": 2.8
+   },
+   {
+    "symbol": "SOL",
+    "usd": 58.87,
+    "change_24h": 2.05
+   }
+  ],
+  "updated": "2026-12-23T11:30:06.695047+00:00"
+ },
+ "tip": {
+  "tag": "coding",
+  "text": "Delete dead code instead of commenting it out. Git keeps the history for you."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}

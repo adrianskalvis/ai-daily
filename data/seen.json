@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "38c61351fe0dc3e7": {
-   "date": "2026-11-22",
-   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power",
-   "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028"
-  },
-  "c82934c02ed902f3": {
-   "date": "2026-11-22",
-   "url": "http://ricapar.net/ClawDOS",
-   "title": "ClawDOS – An AI coding agent for DOS"
-  },
-  "d96f79c069ffeaa8": {
-   "date": "2026-11-22",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN05uaG5QU21lUTRNNEZMWW9tX1YwQ2Yxb1BMaUoxb2wxWXhMS3RkbXU4b3FwMF9sZjdqblZ4MU5pU01CX1JRWmVNbS14SEFLcllRZVpoUjZjMmlxWUNKaS01aU5Ibkc4NWhxMF9Xb3Y5LU9JWDRfd2dUNE5oaE5sOE9TTkhZV3hUa1ZLTGlpNGpnbXpzQWttVHVZNWpCalZJeW5nQk13?oc=5",
-   "title": "Anthropic Mathematician Claims Claude Helped Prove 167-Year-Old Riemann Hypothesis"
-  },
   "6fd4c32fe34a4cba": {
    "date": "2026-11-23",
    "url": "https://huggingface.co/blog/agentic-evals",
@@ -455,6 +440,21 @@
    "date": "2026-12-22",
    "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
    "title": "GPT-Ada is now in private preview for GitHub Copilot"
+  },
+  "89ef39eb0c8b2861": {
+   "date": "2026-12-23",
+   "url": "https://mistral.ai/news/mistral-discovery",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists"
+  },
+  "cb810989b9de80d5": {
+   "date": "2026-12-23",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "title": "Anthropic's Crypto-Notes"
+  },
+  "aeb6ccc70b9b6bc6": {
+   "date": "2026-12-23",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
   }
  }
 }

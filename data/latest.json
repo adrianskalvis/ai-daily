@@ -1,75 +1,57 @@
 {
- "date": "2026-12-22",
- "updated": "2026-12-22T11:38:34.047154+00:00",
+ "date": "2026-12-23",
+ "updated": "2026-12-23T11:29:47.982339+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "6c6bf9729b708b2e",
-   "title": "Introducing OpenAI Voyager",
-   "url": "https://openai.com/index/voyager",
-   "source": "OpenAI News",
+   "id": "89ef39eb0c8b2861",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "source": "Mistral AI",
    "category": "ai",
-   "llm": "GPT",
-   "published": "2026-12-21T14:00:00+00:00",
-   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve…",
-   "thumbnail": "https://i.ytimg.com/vi/k6k-l4MAPCg/hqdefault.jpg",
-   "why": "In 4 sources",
-   "score": 22.0,
-   "also_in": [
-    "OpenAI (YouTube)",
-    "Hacker News",
-    "OpenAI (via Google News)"
-   ],
-   "hn_points": 626,
-   "hn_url": "https://news.ycombinator.com/item?id=50990681"
-  },
-  {
-   "id": "7f261ffd7950021b",
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "llm": "Claude",
-   "published": "2026-12-21T23:47:39+00:00",
-   "summary": "Anthropic released two new models today , presumably their last releases before Christmas.",
+   "llm": "Mistral",
+   "published": "2026-12-22T12:00:42+00:00",
+   "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
    "why": "In 2 sources",
-   "score": 20.0,
+   "score": 16.0,
    "also_in": [
     "Hacker News"
    ],
-   "hn_points": 501,
-   "hn_url": "https://news.ycombinator.com/item?id=50999634"
+   "hn_points": 1511,
+   "hn_url": "https://news.ycombinator.com/item?id=51008586"
   },
   {
-   "id": "081a44a659dd0a38",
-   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
-   "source": "GitHub Changelog · Copilot",
-   "category": "code",
-   "published": "2026-12-21T22:00:36+00:00",
-   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot.",
-   "thumbnail": "https://i.ytimg.com/vi/hSEQpCT99fA/hqdefault.jpg",
-   "why": "In 5 sources",
-   "score": 17.0,
+   "id": "cb810989b9de80d5",
+   "title": "Anthropic's Crypto-Notes",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "source": "Hacker News",
+   "category": "crypto",
+   "published": "2026-12-22T19:56:29+00:00",
+   "why": "In 4 sources",
+   "score": 15.08,
    "also_in": [
-    "Claude (YouTube)",
-    "Anthropic (via Google News)",
-    "The GitHub Blog (via Google News)",
-    "Windows Forum (via Google News)"
-   ]
+    "CoinDesk (via Google News)",
+    "Startup Fortune (via Google News)",
+    "ClashReport (via Google News)"
+   ],
+   "hn_points": 204,
+   "hn_url": "https://news.ycombinator.com/item?id=51012335",
+   "kind": "hn"
   },
   {
-   "id": "c62bdb672c02da7a",
-   "title": "GPT-Ada is now in private preview for GitHub Copilot",
-   "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
-   "source": "GitHub Changelog · Copilot",
-   "category": "code",
-   "published": "2026-12-21T14:43:59+00:00",
-   "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.",
-   "why": "In 2 sources",
-   "score": 14.0,
+   "id": "aeb6ccc70b9b6bc6",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-22T19:00:00+00:00",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and…",
+   "why": "In 3 sources",
+   "score": 15.0,
    "also_in": [
-    "The GitHub Blog (via Google News)"
+    "OpenAI (via Google News)",
+    "Emergent (via Google News)"
    ]
   }
  ],
@@ -77,29 +59,57 @@
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 45490.0,
-    "change_24h": 1.02
+    "usd": 47150.0,
+    "change_24h": 3.64
    },
    {
     "symbol": "ETH",
-    "usd": 1475.42,
-    "change_24h": -1.18
+    "usd": 1515.12,
+    "change_24h": 2.8
    },
    {
     "symbol": "SOL",
-    "usd": 57.64,
-    "change_24h": -0.21
+    "usd": 58.87,
+    "change_24h": 2.05
    }
   ],
-  "updated": "2026-12-22T11:38:52.162149+00:00"
+  "updated": "2026-12-23T11:30:06.695047+00:00"
  },
  "tip": {
   "tag": "coding",
-  "text": "Name things for what they do, not how they do it. A reader should not need the body."
+  "text": "Delete dead code instead of commenting it out. Git keeps the history for you."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-23",
+   "picks": [
+    {
+     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "url": "https://mistral.ai/news/mistral-discovery/",
+     "source": "Mistral AI",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "Mistral"
+    },
+    {
+     "title": "Anthropic's Crypto-Notes",
+     "url": "https://github.com/anthropics/crypto-notes",
+     "source": "Hacker News",
+     "category": "crypto",
+     "why": "In 4 sources"
+    },
+    {
+     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates",
+     "source": "OpenAI News",
+     "category": "ai",
+     "why": "In 3 sources",
+     "llm": "GPT"
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "picks": [
@@ -278,34 +288,6 @@
      "source": "GitHub Changelog · Copilot",
      "category": "code",
      "why": "In 2 sources"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "picks": [
-    {
-     "title": "Dynamic Weird Machine Programming",
-     "url": "https://openai.com/index/dynamic-weird-machine-programming",
-     "source": "OpenAI News",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "GitHub Enterprise Server 3.23 is now generally available",
-     "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
-     "source": "GitHub Changelog · Copilot",
-     "category": "code",
-     "why": "Official post"
-    },
-    {
-     "title": "AI use is accelerating. So is the gap between companies.",
-     "url": "https://openai.com/index/enterprise-ai-in-2027",
-     "source": "OpenAI News",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "GPT"
     }
    ]
   }
