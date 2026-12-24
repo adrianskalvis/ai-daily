@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-24",
+ "updated": "2026-12-24T11:29:46.609450+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "a1fa4feb96a2c9f4",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Claude",
+   "published": "2026-12-23T13:19:20+00:00",
+   "why": "HN 586 points",
+   "score": 12.0,
+   "hn_points": 586,
+   "hn_url": "https://news.ycombinator.com/item?id=51022703",
+   "kind": "hn"
+  },
+  {
+   "id": "11af01232ac10b2f",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "OpenAI News",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "why": "In 2 sources",
+   "score": 11.0,
+   "also_in": [
+    "OpenAI (via Google News)"
+   ]
+  },
+  {
+   "id": "f73cadd1f18e511a",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "source": "Hacker News",
+   "category": "code",
+   "published": "2026-12-23T06:40:37+00:00",
+   "why": "HN 223 points",
+   "score": 8.46,
+   "hn_points": 223,
+   "hn_url": "https://news.ycombinator.com/item?id=51019266",
+   "kind": "hn"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 48202.0,
+    "change_24h": 2.26
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1561.29,
+    "change_24h": 3.1
+   },
+   {
+    "symbol": "SOL",
+    "usd": 60.4,
+    "change_24h": 2.64
+   }
+  ],
+  "updated": "2026-12-24T11:30:03.079335+00:00"
+ },
+ "tip": {
+  "tag": "coding",
+  "text": "Read the error message twice before searching. Most of the answer is in it."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}
