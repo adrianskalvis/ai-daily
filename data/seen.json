@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "cda9d1c7030b6c10": {
-   "date": "2026-11-24",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG1KWnZ3U0RzWUpsWUplSWlGLXBqaDNmOURyZjE0NW1qblJCa2cwSDh3cDNnY1hGZ3MxNGVreFVCWjlsTldla2NFdmhzczU0bzJHdndGUXVwV3VSTzNyVFVzbk9XQWljdzhWMkZZQmpTQzc1eFphb0xOcHpvQXZzbzFPWE9kQ1otOHfSAYoBQVVfeXFMTVRtSlp2d1NEc1lKbFlKZUlpRi1wamgzZjlEcmYxNDVtam5SQmtnMEg4d3AzZ2NYRmdzMTRla3hVQlo5bE5XZWtjRXZoc3M1NG8yR3Z3RlF1cFd1Uk8zclRVc25PV0FpY3c4VjJGWUJqU0M3NXhaYW9MTnB6b0F2c28xT1hPZENaLTh3?oc=5",
-   "title": "Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes"
-  },
-  "b3101c1ca810f6ed": {
-   "date": "2026-11-24",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUdkSUFqUUdSaDIwclBOdjhNS2ltR3hsOW4tQTlMTzAzVjVrazZLN3J1eWJsYm02NDBOcUFlLXdoRV9CY3F2OHdwb215cm5mamdRZTBBS19keDhieXZiQ080SnJlTFVsNEpjNkEzMlBjOUhTSHNHTzZwNHJiYTBzSnpDemUwdFNxTXNDRHB3VEs5cnhIUTJpZ1FMd3Z1OTBXRG00Q0dlSmlqUW53eEd2dDJKaVJlRDVQdXFB?oc=5",
-   "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes"
-  },
-  "ef8096d74f5dfd33": {
-   "date": "2026-11-24",
-   "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you",
-   "title": "LLM agents work for their parent companies, not for you"
-  },
   "3c6728c1bfd19879": {
    "date": "2026-11-25",
    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -455,6 +440,21 @@
    "date": "2026-12-24",
    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
+  },
+  "5fd8303f088f1ebf": {
+   "date": "2026-12-25",
+   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+   "title": "Automations cron trigger and more in Copilot for JetBrains"
+  },
+  "afb3ce76f0bd6df8": {
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5",
+   "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas"
+  },
+  "a1329ec12dd9439c": {
+   "date": "2026-12-25",
+   "url": "https://youtube.com/watch?v=0R96QvzoPfI",
+   "title": "Get the most out of GPT-6.3 Astra"
   }
  }
 }

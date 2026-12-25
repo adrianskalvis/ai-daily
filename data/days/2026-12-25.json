@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-25",
+ "updated": "2026-12-25T11:32:47.411782+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "5fd8303f088f1ebf",
+   "title": "Automations cron trigger and more in Copilot for JetBrains",
+   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "source": "GitHub Changelog · Copilot",
+   "category": "code",
+   "published": "2026-12-24T19:35:18+00:00",
+   "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains.",
+   "why": "In 2 sources",
+   "score": 11.0,
+   "also_in": [
+    "The GitHub Blog (via Google News)"
+   ]
+  },
+  {
+   "id": "afb3ce76f0bd6df8",
+   "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5",
+   "source": "The Economic Times (via Google News)",
+   "category": "ai",
+   "llm": "Grok",
+   "published": "2026-12-25T05:22:13+00:00",
+   "why": "In 2 sources",
+   "score": 10.0,
+   "also_in": [
+    "BigGo Finance (via Google News)"
+   ]
+  },
+  {
+   "id": "a1329ec12dd9439c",
+   "title": "Get the most out of GPT-6.3 Astra",
+   "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+   "source": "OpenAI (YouTube)",
+   "category": "ai",
+   "llm": "GPT",
+   "published": "2026-12-24T17:00:02+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
+   "why": "Official post",
+   "score": 9.0,
+   "kind": "video"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 50209.0,
+    "change_24h": 4.08
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1604.84,
+    "change_24h": 2.74
+   },
+   {
+    "symbol": "SOL",
+    "usd": 62.27,
+    "change_24h": 3.11
+   }
+  ],
+  "updated": "2026-12-25T11:33:03.015435+00:00"
+ },
+ "tip": {
+  "tag": "coding",
+  "text": "Pin dependency versions in requirements.txt so builds stay reproducible."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}
