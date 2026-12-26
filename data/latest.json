@@ -1,77 +1,106 @@
 {
- "date": "2026-12-25",
- "updated": "2026-12-25T11:32:47.411782+00:00",
+ "date": "2026-12-26",
+ "updated": "2026-12-26T10:59:23.519442+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "5fd8303f088f1ebf",
-   "title": "Automations cron trigger and more in Copilot for JetBrains",
-   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-   "source": "GitHub Changelog · Copilot",
-   "category": "code",
-   "published": "2026-12-24T19:35:18+00:00",
-   "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains.",
-   "why": "In 2 sources",
-   "score": 11.0,
-   "also_in": [
-    "The GitHub Blog (via Google News)"
-   ]
-  },
-  {
-   "id": "afb3ce76f0bd6df8",
-   "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5",
-   "source": "The Economic Times (via Google News)",
+   "id": "ed76c0b96ecda009",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source": "Hacker News",
    "category": "ai",
-   "llm": "Grok",
-   "published": "2026-12-25T05:22:13+00:00",
-   "why": "In 2 sources",
-   "score": 10.0,
-   "also_in": [
-    "BigGo Finance (via Google News)"
-   ]
-  },
-  {
-   "id": "a1329ec12dd9439c",
-   "title": "Get the most out of GPT-6.3 Astra",
-   "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
-   "source": "OpenAI (YouTube)",
-   "category": "ai",
-   "llm": "GPT",
-   "published": "2026-12-24T17:00:02+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
-   "why": "Official post",
+   "llm": "Claude",
+   "published": "2026-12-25T19:58:31+00:00",
+   "why": "HN 387 points",
    "score": 9.0,
-   "kind": "video"
+   "hn_points": 387,
+   "hn_url": "https://news.ycombinator.com/item?id=51053188",
+   "kind": "hn"
+  },
+  {
+   "id": "4f2ac1f041582053",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Claude",
+   "published": "2026-12-25T15:34:21+00:00",
+   "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and…",
+   "why": "HN 314 points",
+   "score": 9.0,
+   "hn_points": 314,
+   "hn_url": "https://news.ycombinator.com/item?id=51050528",
+   "kind": "hn"
+  },
+  {
+   "id": "f23b85f80cb1e267",
+   "title": "Study finds tech companies hiring 40 per cent fewer junior engineers after GitHub Copilot adoption",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQWdRQndIdENVY0p2amlMZVJrUmRSQzduVXhLWWthdzU1YlNvLXZUeWZzVHpiT1llQXV2N19JdEduNC1kczl1LUNVLVA5ZWpKT3p3djZNTzR3SW11czI0V1BTNUM3NnE3UU9Hb2trRmRfUDNNZmRVVmFrQ1VKRS1fTm9MZ202WjhOeF9qZjU5ZnNycDhRMWpkZ29aV0FQVzl3OGxqTnBxazlmUXBLTXdGUUV2cDZjZXQtWHo5ckVUZGJFSGJNeVpRVnVUYTFMbVdkUnY2Snh2N0VGaGduMzFPTi1RYWdBNk9SVEFHamlsZGh4VnZSaU1vd2VLdFBUeVJnRjMyU0s4OTJ2N3pMTFN5c2lMVzTSAeQBQVVfeXFMT3FYV1ExT0JsQVBic1JDYkc4SHRtcl9CVG1LQVE1WF82c3FjYTRJZ1paRXJTeHlqLV9iTm5JeG9URU5jSmpNTnZyMzhaQ3JCRy0zYXZMRG9Ob2JoNTNHOTBSZ2ROZDFxaUJvMld5cDRNRW1ZTHJZeVVjVjE5OTBqMTk4RDBVaVNCNGhETGJEUV9KZHgxb1htSl9VbmtsOWxHaElQaFpuY3FIZmM4bi1mNVNSZU95aC01Nm5BRDVHa3E5RzZBNk5qY1hwWkw4NEJmLWZrUFkybGlEQ2JRd2pYc0NlV2Nq?oc=5",
+   "source": "TechGig (via Google News)",
+   "category": "code",
+   "published": "2026-12-25T23:20:58+00:00",
+   "why": "In 2 sources",
+   "score": 7.0,
+   "also_in": [
+    "India Today (via Google News)"
+   ]
   }
  ],
  "crypto": {
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 50209.0,
-    "change_24h": 4.08
+    "usd": 49344.0,
+    "change_24h": -2.19
    },
    {
     "symbol": "ETH",
-    "usd": 1604.84,
-    "change_24h": 2.74
+    "usd": 1574.68,
+    "change_24h": -2.4
    },
    {
     "symbol": "SOL",
-    "usd": 62.27,
-    "change_24h": 3.11
+    "usd": 60.14,
+    "change_24h": -3.6
    }
   ],
-  "updated": "2026-12-25T11:33:03.015435+00:00"
+  "updated": "2026-12-26T10:59:38.667394+00:00"
  },
  "tip": {
   "tag": "coding",
-  "text": "Pin dependency versions in requirements.txt so builds stay reproducible."
+  "text": "Put configuration at the top of the file or in one config object. Nobody hunts for magic numbers."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-26",
+   "picks": [
+    {
+     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "HN 387 points",
+     "llm": "Claude"
+    },
+    {
+     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "HN 314 points",
+     "llm": "Claude"
+    },
+    {
+     "title": "Study finds tech companies hiring 40 per cent fewer junior engineers after GitHub Copilot adoption",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQWdRQndIdENVY0p2amlMZVJrUmRSQzduVXhLWWthdzU1YlNvLXZUeWZzVHpiT1llQXV2N19JdEduNC1kczl1LUNVLVA5ZWpKT3p3djZNTzR3SW11czI0V1BTNUM3NnE3UU9Hb2trRmRfUDNNZmRVVmFrQ1VKRS1fTm9MZ202WjhOeF9qZjU5ZnNycDhRMWpkZ29aV0FQVzl3OGxqTnBxazlmUXBLTXdGUUV2cDZjZXQtWHo5ckVUZGJFSGJNeVpRVnVUYTFMbVdkUnY2Snh2N0VGaGduMzFPTi1RYWdBNk9SVEFHamlsZGh4VnZSaU1vd2VLdFBUeVJnRjMyU0s4OTJ2N3pMTFN5c2lMVzTSAeQBQVVfeXFMT3FYV1ExT0JsQVBic1JDYkc4SHRtcl9CVG1LQVE1WF82c3FjYTRJZ1paRXJTeHlqLV9iTm5JeG9URU5jSmpNTnZyMzhaQ3JCRy0zYXZMRG9Ob2JoNTNHOTBSZ2ROZDFxaUJvMld5cDRNRW1ZTHJZeVVjVjE5OTBqMTk4RDBVaVNCNGhETGJEUV9KZHgxb1htSl9VbmtsOWxHaElQaFpuY3FIZmM4bi1mNVNSZU95aC01Nm5BRDVHa3E5RzZBNk5qY1hwWkw4NEJmLWZrUFkybGlEQ2JRd2pYc0NlV2Nq?oc=5",
+     "source": "TechGig (via Google News)",
+     "category": "code",
+     "why": "In 2 sources"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "picks": [
@@ -243,41 +272,6 @@
      "source": "Hacker News",
      "category": "code",
      "why": "HN 104 points"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "picks": [
-    {
-     "title": "Introducing GPT-Live-1.2 with full-duplex video",
-     "url": "https://openai.com/index/introducing-gpt-live-1-2",
-     "source": "OpenAI News",
-     "category": "ai",
-     "why": "In 5 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "Gemini Helium in GitHub Copilot",
-     "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-     "source": "GitHub Changelog · Copilot",
-     "category": "code",
-     "why": "In 2 sources"
-    },
-    {
-     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-     "url": "https://openai.com/business/customer-stories/qodo",
-     "source": "OpenAI News",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "Separate policy for Copilot in GitHub Mobile",
-     "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-     "source": "GitHub Changelog · Copilot",
-     "category": "code",
-     "why": "In 2 sources"
     }
    ]
   }

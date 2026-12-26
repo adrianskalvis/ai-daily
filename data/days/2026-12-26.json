@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-26",
+ "updated": "2026-12-26T10:59:23.519442+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "ed76c0b96ecda009",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Claude",
+   "published": "2026-12-25T19:58:31+00:00",
+   "why": "HN 387 points",
+   "score": 9.0,
+   "hn_points": 387,
+   "hn_url": "https://news.ycombinator.com/item?id=51053188",
+   "kind": "hn"
+  },
+  {
+   "id": "4f2ac1f041582053",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Claude",
+   "published": "2026-12-25T15:34:21+00:00",
+   "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and…",
+   "why": "HN 314 points",
+   "score": 9.0,
+   "hn_points": 314,
+   "hn_url": "https://news.ycombinator.com/item?id=51050528",
+   "kind": "hn"
+  },
+  {
+   "id": "f23b85f80cb1e267",
+   "title": "Study finds tech companies hiring 40 per cent fewer junior engineers after GitHub Copilot adoption",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQWdRQndIdENVY0p2amlMZVJrUmRSQzduVXhLWWthdzU1YlNvLXZUeWZzVHpiT1llQXV2N19JdEduNC1kczl1LUNVLVA5ZWpKT3p3djZNTzR3SW11czI0V1BTNUM3NnE3UU9Hb2trRmRfUDNNZmRVVmFrQ1VKRS1fTm9MZ202WjhOeF9qZjU5ZnNycDhRMWpkZ29aV0FQVzl3OGxqTnBxazlmUXBLTXdGUUV2cDZjZXQtWHo5ckVUZGJFSGJNeVpRVnVUYTFMbVdkUnY2Snh2N0VGaGduMzFPTi1RYWdBNk9SVEFHamlsZGh4VnZSaU1vd2VLdFBUeVJnRjMyU0s4OTJ2N3pMTFN5c2lMVzTSAeQBQVVfeXFMT3FYV1ExT0JsQVBic1JDYkc4SHRtcl9CVG1LQVE1WF82c3FjYTRJZ1paRXJTeHlqLV9iTm5JeG9URU5jSmpNTnZyMzhaQ3JCRy0zYXZMRG9Ob2JoNTNHOTBSZ2ROZDFxaUJvMld5cDRNRW1ZTHJZeVVjVjE5OTBqMTk4RDBVaVNCNGhETGJEUV9KZHgxb1htSl9VbmtsOWxHaElQaFpuY3FIZmM4bi1mNVNSZU95aC01Nm5BRDVHa3E5RzZBNk5qY1hwWkw4NEJmLWZrUFkybGlEQ2JRd2pYc0NlV2Nq?oc=5",
+   "source": "TechGig (via Google News)",
+   "category": "code",
+   "published": "2026-12-25T23:20:58+00:00",
+   "why": "In 2 sources",
+   "score": 7.0,
+   "also_in": [
+    "India Today (via Google News)"
+   ]
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 49344.0,
+    "change_24h": -2.19
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1574.68,
+    "change_24h": -2.4
+   },
+   {
+    "symbol": "SOL",
+    "usd": 60.14,
+    "change_24h": -3.6
+   }
+  ],
+  "updated": "2026-12-26T10:59:38.667394+00:00"
+ },
+ "tip": {
+  "tag": "coding",
+  "text": "Put configuration at the top of the file or in one config object. Nobody hunts for magic numbers."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}
