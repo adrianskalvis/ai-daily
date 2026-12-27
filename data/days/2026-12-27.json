@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-27",
+ "updated": "2026-12-27T11:10:45.232414+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "b22f0f4dfc6cc722",
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "source": "Hacker News",
+   "category": "code",
+   "published": "2026-12-26T15:20:23+00:00",
+   "why": "HN 258 points",
+   "score": 9.0,
+   "hn_points": 258,
+   "hn_url": "https://news.ycombinator.com/item?id=51062008",
+   "kind": "hn"
+  },
+  {
+   "id": "71712830baedc760",
+   "title": "Elon Musk updates Grok 4.8 launch plans with 1.8T parameter model",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdURmZldCeG5UN1NzazkyUS1NS21Ba0NqeEtlbDVmQnZQWk5fcUo3dWRhYWt1XzJuU1lmWUdsMnFidENqME1GSy1aNGthQWZneDNNMzI4SUV6S0dKZnU1cEdrMDhHNVJodEJ6b19FejFNZ1FKQi03SGJJVUZCQVNVblhjOA?oc=5",
+   "source": "UkrMedia News (via Google News)",
+   "category": "ai",
+   "llm": "Grok",
+   "published": "2026-12-26T12:17:50+00:00",
+   "why": "Notable",
+   "score": 8.0
+  },
+  {
+   "id": "eb3eb0509dbae185",
+   "title": "Google Gemini 5 Release Date: What We Know So Far",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByR0hiYkpFcWsyUDd0dEhidzlxSVRvRjFEYWgyWUZIM1lrWnZMTzdrVUFrNTZ4TDc0QnZfbGU1RzhRcGs?oc=5",
+   "source": "Fello AI (via Google News)",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-26T04:35:06+00:00",
+   "why": "Notable",
+   "score": 8.0
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 49811.0,
+    "change_24h": 0.89
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1594.07,
+    "change_24h": 1.17
+   },
+   {
+    "symbol": "SOL",
+    "usd": 60.36,
+    "change_24h": 0.32
+   }
+  ],
+  "updated": "2026-12-27T11:10:57.794545+00:00"
+ },
+ "tip": {
+  "tag": "coding",
+  "text": "Use a virtual environment per project. System Python is for the system."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}

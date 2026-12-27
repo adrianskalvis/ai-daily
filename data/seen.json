@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "244a3e8cb4f170fa": {
-   "date": "2026-11-26",
-   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-   "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster"
-  },
-  "c01600d4160315a4": {
-   "date": "2026-11-26",
-   "url": "https://huggingface.co/blog/training-swarms",
-   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
-  },
-  "f63f4cad14680799": {
-   "date": "2026-11-26",
-   "url": "https://github.com/lsernau/grh-lean",
-   "title": "Much shorter version of GRH Lean verification from Anthropic"
-  },
   "e17b1d8c8849cd34": {
    "date": "2026-11-27",
    "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together",
@@ -455,6 +440,21 @@
    "date": "2026-12-26",
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQWdRQndIdENVY0p2amlMZVJrUmRSQzduVXhLWWthdzU1YlNvLXZUeWZzVHpiT1llQXV2N19JdEduNC1kczl1LUNVLVA5ZWpKT3p3djZNTzR3SW11czI0V1BTNUM3NnE3UU9Hb2trRmRfUDNNZmRVVmFrQ1VKRS1fTm9MZ202WjhOeF9qZjU5ZnNycDhRMWpkZ29aV0FQVzl3OGxqTnBxazlmUXBLTXdGUUV2cDZjZXQtWHo5ckVUZGJFSGJNeVpRVnVUYTFMbVdkUnY2Snh2N0VGaGduMzFPTi1RYWdBNk9SVEFHamlsZGh4VnZSaU1vd2VLdFBUeVJnRjMyU0s4OTJ2N3pMTFN5c2lMVzTSAeQBQVVfeXFMT3FYV1ExT0JsQVBic1JDYkc4SHRtcl9CVG1LQVE1WF82c3FjYTRJZ1paRXJTeHlqLV9iTm5JeG9URU5jSmpNTnZyMzhaQ3JCRy0zYXZMRG9Ob2JoNTNHOTBSZ2ROZDFxaUJvMld5cDRNRW1ZTHJZeVVjVjE5OTBqMTk4RDBVaVNCNGhETGJEUV9KZHgxb1htSl9VbmtsOWxHaElQaFpuY3FIZmM4bi1mNVNSZU95aC01Nm5BRDVHa3E5RzZBNk5qY1hwWkw4NEJmLWZrUFkybGlEQ2JRd2pYc0NlV2Nq?oc=5",
    "title": "Study finds tech companies hiring 40 per cent fewer junior engineers after GitHub Copilot adoption"
+  },
+  "b22f0f4dfc6cc722": {
+   "date": "2026-12-27",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna"
+  },
+  "71712830baedc760": {
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdURmZldCeG5UN1NzazkyUS1NS21Ba0NqeEtlbDVmQnZQWk5fcUo3dWRhYWt1XzJuU1lmWUdsMnFidENqME1GSy1aNGthQWZneDNNMzI4SUV6S0dKZnU1cEdrMDhHNVJodEJ6b19FejFNZ1FKQi03SGJJVUZCQVNVblhjOA?oc=5",
+   "title": "Elon Musk updates Grok 4.8 launch plans with 1.8T parameter model"
+  },
+  "eb3eb0509dbae185": {
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByR0hiYkpFcWsyUDd0dEhidzlxSVRvRjFEYWgyWUZIM1lrWnZMTzdrVUFrNTZ4TDc0QnZfbGU1RzhRcGs?oc=5",
+   "title": "Google Gemini 5 Release Date: What We Know So Far"
   }
  }
 }
