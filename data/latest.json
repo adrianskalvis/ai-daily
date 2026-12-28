@@ -1,71 +1,111 @@
 {
- "date": "2026-12-27",
- "updated": "2026-12-27T11:10:45.232414+00:00",
+ "date": "2026-12-28",
+ "updated": "2026-12-28T13:09:27.663832+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "b22f0f4dfc6cc722",
-   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "id": "0f1ee0be9447fd03",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-27T14:50:31+00:00",
+   "why": "In 3 sources",
+   "score": 15.56,
+   "also_in": [
+    "Hacker News",
+    "Google DeepMind (via Google News)"
+   ],
+   "hn_points": 178,
+   "hn_url": "https://news.ycombinator.com/item?id=51074534"
+  },
+  {
+   "id": "594b78570a58d7f8",
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
    "source": "Hacker News",
-   "category": "code",
-   "published": "2026-12-26T15:20:23+00:00",
-   "why": "HN 258 points",
-   "score": 9.0,
-   "hn_points": 258,
-   "hn_url": "https://news.ycombinator.com/item?id=51062008",
+   "category": "ai",
+   "llm": "Claude",
+   "published": "2026-12-27T23:05:55+00:00",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "Kotaku (via Google News)"
+   ],
+   "hn_points": 481,
+   "hn_url": "https://news.ycombinator.com/item?id=51079241",
    "kind": "hn"
   },
   {
-   "id": "71712830baedc760",
-   "title": "Elon Musk updates Grok 4.8 launch plans with 1.8T parameter model",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdURmZldCeG5UN1NzazkyUS1NS21Ba0NqeEtlbDVmQnZQWk5fcUo3dWRhYWt1XzJuU1lmWUdsMnFidENqME1GSy1aNGthQWZneDNNMzI4SUV6S0dKZnU1cEdrMDhHNVJodEJ6b19FejFNZ1FKQi03SGJJVUZCQVNVblhjOA?oc=5",
-   "source": "UkrMedia News (via Google News)",
-   "category": "ai",
-   "llm": "Grok",
-   "published": "2026-12-26T12:17:50+00:00",
-   "why": "Notable",
-   "score": 8.0
-  },
-  {
-   "id": "eb3eb0509dbae185",
-   "title": "Google Gemini 5 Release Date: What We Know So Far",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByR0hiYkpFcWsyUDd0dEhidzlxSVRvRjFEYWgyWUZIM1lrWnZMTzdrVUFrNTZ4TDc0QnZfbGU1RzhRcGs?oc=5",
-   "source": "Fello AI (via Google News)",
-   "category": "ai",
-   "llm": "Gemini",
-   "published": "2026-12-26T04:35:06+00:00",
-   "why": "Notable",
-   "score": 8.0
+   "id": "367c6c042deb959c",
+   "title": "Five 'best brands' to sell on Vinted for those flogging unwanted Christmas gifts",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1ZRbTV1X3FoRVN4cjA0c1IxekFMY3l6Nm15WEROYWdiYmlUVnJUSTJuVVVxa3ltR0VSVUc3U01sWi1QSXIzT1J5X3Z6UTh4MXFEYVpRTS1PNU53a1BBV1UwdmhyWGZZZmJyVGg4ZGR1ZmF4U3dFU1VYdk4ybUZyOHpoRko0a2FQaC1R?oc=5",
+   "source": "The Sun (via Google News)",
+   "category": "reselling",
+   "published": "2026-12-27T12:00:00+00:00",
+   "why": "In 2 sources",
+   "score": 7.0,
+   "also_in": [
+    "The Irish Sun (via Google News)"
+   ]
   }
  ],
  "crypto": {
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 49811.0,
-    "change_24h": 0.89
+    "usd": 48293.0,
+    "change_24h": -3.04
    },
    {
     "symbol": "ETH",
-    "usd": 1594.07,
-    "change_24h": 1.17
+    "usd": 1535.2,
+    "change_24h": -3.66
    },
    {
     "symbol": "SOL",
-    "usd": 60.36,
-    "change_24h": 0.32
+    "usd": 58.78,
+    "change_24h": -2.77
    }
   ],
-  "updated": "2026-12-27T11:10:57.794545+00:00"
+  "updated": "2026-12-28T13:09:43.843136+00:00"
  },
  "tip": {
   "tag": "coding",
-  "text": "Use a virtual environment per project. System Python is for the system."
+  "text": "Log inputs and outputs at boundaries: network calls, file writes, external commands."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-28",
+   "picks": [
+    {
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "source": "Google DeepMind",
+     "category": "ai",
+     "why": "In 3 sources",
+     "llm": "Gemini"
+    },
+    {
+     "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+     "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "Claude"
+    },
+    {
+     "title": "Five 'best brands' to sell on Vinted for those flogging unwanted Christmas gifts",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1ZRbTV1X3FoRVN4cjA0c1IxekFMY3l6Nm15WEROYWdiYmlUVnJUSTJuVVVxa3ltR0VSVUc3U01sWi1QSXIzT1J5X3Z6UTh4MXFEYVpRTS1PNU53a1BBV1UwdmhyWGZZZmJyVGg4ZGR1ZmF4U3dFU1VYdk4ybUZyOHpoRko0a2FQaC1R?oc=5",
+     "source": "The Sun (via Google News)",
+     "category": "reselling",
+     "why": "In 2 sources"
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "picks": [
@@ -238,34 +278,6 @@
      "source": "GitHub Changelog · Copilot",
      "category": "code",
      "why": "In 2 sources"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "picks": [
-    {
-     "title": "Introducing Skydive",
-     "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
-     "source": "OpenAI (YouTube)",
-     "category": "ai",
-     "why": "Official release",
-     "llm": "GPT"
-    },
-    {
-     "title": "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5",
-     "source": "International Business Times (via Google News)",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "Gemini"
-    },
-    {
-     "title": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlNqN2dad2RDMi1BNGx0N1lTV1poaUZlMVVUTERfeHRmd2lDUW1EeVhQQ3gwOGZaOXNhbWVHT2dYRF9NTkNaLXRjWTZVZXhkZTRRRjB2WlIzcVdaSUZJNnRwcm43THFHUDdpdjVBV2lKOHZYaDNNYjVhdU14UEZpbDJtV1ItcS14ZHVKcA?oc=5",
-     "source": "AI Weekly (via Google News)",
-     "category": "code",
-     "why": "In 3 sources"
     }
    ]
   }

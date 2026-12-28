@@ -1,21 +1,6 @@
 {
  "version": 1,
  "items": {
-  "e17b1d8c8849cd34": {
-   "date": "2026-11-27",
-   "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together",
-   "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together"
-  },
-  "bce85b676581c456": {
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWdodFNyY0JqWEdzaHowQlNrVXZMb1B5SUh4Z0ZpZVFzNG9weVFXUTVOZUZMVE1YaURlVC0xQU03ejZZclZmYjdNdXpka3lHMWpyTnhuWG9Pdzhwb2VNSUlUZkJyZjZDTHhrRDZNVEJWTzRpdTdfZ0EyZ2hOR19MYlVVejBpNUtZYUt1SEFBbmo5YlkxRW1mVXdNMGhOb2R2VG81U2xFWQ?oc=5",
-   "title": "OpenAI fixes billing error, leaving GPT-6.2 users hitting limits faster"
-  },
-  "1d45997e4997625f": {
-   "date": "2026-11-27",
-   "url": "https://devnull.land/amd-specific-llama-cpp",
-   "title": "AMD-specific fork of llama.cpp"
-  },
   "fcb9d60477b63a8d": {
    "date": "2026-11-28",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrdlBXMW4wTmxsZWhIdjB5ZHBoRlhQNXAzNk0wZXNEQlNtZDN4QzVXX1VTQUpndjlVYmZEQ0YtUFdqTG1EcE5tX19mbkNGY0hPNjVOTkxzaklubUxtT0liODBNNHVUaVVubHdHdHFoMURHd3JqUWc?oc=5",
@@ -455,6 +440,21 @@
    "date": "2026-12-27",
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByR0hiYkpFcWsyUDd0dEhidzlxSVRvRjFEYWgyWUZIM1lrWnZMTzdrVUFrNTZ4TDc0QnZfbGU1RzhRcGs?oc=5",
    "title": "Google Gemini 5 Release Date: What We Know So Far"
+  },
+  "0f1ee0be9447fd03": {
+   "date": "2026-12-28",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "title": "Dedicated cryptanalysis safeguards for Gemini"
+  },
+  "594b78570a58d7f8": {
+   "date": "2026-12-28",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\""
+  },
+  "367c6c042deb959c": {
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1ZRbTV1X3FoRVN4cjA0c1IxekFMY3l6Nm15WEROYWdiYmlUVnJUSTJuVVVxa3ltR0VSVUc3U01sWi1QSXIzT1J5X3Z6UTh4MXFEYVpRTS1PNU53a1BBV1UwdmhyWGZZZmJyVGg4ZGR1ZmF4U3dFU1VYdk4ybUZyOHpoRko0a2FQaC1R?oc=5",
+   "title": "Five 'best brands' to sell on Vinted for those flogging unwanted Christmas gifts"
   }
  }
 }
