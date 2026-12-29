@@ -1,16 +1,6 @@
 {
  "version": 1,
  "items": {
-  "fcb9d60477b63a8d": {
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrdlBXMW4wTmxsZWhIdjB5ZHBoRlhQNXAzNk0wZXNEQlNtZDN4QzVXX1VTQUpndjlVYmZEQ0YtUFdqTG1EcE5tX19mbkNGY0hPNjVOTkxzaklubUxtT0liODBNNHVUaVVubHdHdHFoMURHd3JqUWc?oc=5",
-   "title": "Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window"
-  },
-  "138e1e18872d9e9b": {
-   "date": "2026-11-28",
-   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-   "title": "Claude sabotaging ML research tasks?"
-  },
   "d43683188248c62a": {
    "date": "2026-11-29",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
@@ -455,6 +445,21 @@
    "date": "2026-12-28",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1ZRbTV1X3FoRVN4cjA0c1IxekFMY3l6Nm15WEROYWdiYmlUVnJUSTJuVVVxa3ltR0VSVUc3U01sWi1QSXIzT1J5X3Z6UTh4MXFEYVpRTS1PNU53a1BBV1UwdmhyWGZZZmJyVGg4ZGR1ZmF4U3dFU1VYdk4ybUZyOHpoRko0a2FQaC1R?oc=5",
    "title": "Five 'best brands' to sell on Vinted for those flogging unwanted Christmas gifts"
+  },
+  "02098b1a61cb41f2": {
+   "date": "2026-12-29",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "title": "Removing a fraud prevention test from Claude"
+  },
+  "eebd76522f50bbd8": {
+   "date": "2026-12-29",
+   "url": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "title": "The Mind of a DeepSeek Engineer"
+  },
+  "d57cf898e3332264": {
+   "date": "2026-12-29",
+   "url": "https://theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+   "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape"
   }
  }
 }

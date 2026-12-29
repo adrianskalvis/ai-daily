@@ -1,53 +1,54 @@
 {
- "date": "2026-12-28",
- "updated": "2026-12-28T13:09:27.663832+00:00",
+ "date": "2026-12-29",
+ "updated": "2026-12-29T12:35:11.566763+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "0f1ee0be9447fd03",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "llm": "Gemini",
-   "published": "2026-12-27T14:50:31+00:00",
-   "why": "In 3 sources",
-   "score": 15.56,
-   "also_in": [
-    "Hacker News",
-    "Google DeepMind (via Google News)"
-   ],
-   "hn_points": 178,
-   "hn_url": "https://news.ycombinator.com/item?id=51074534"
-  },
-  {
-   "id": "594b78570a58d7f8",
-   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "id": "02098b1a61cb41f2",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
    "source": "Hacker News",
    "category": "ai",
    "llm": "Claude",
-   "published": "2026-12-27T23:05:55+00:00",
+   "published": "2026-12-29T01:18:53+00:00",
    "why": "In 2 sources",
    "score": 14.0,
    "also_in": [
-    "Kotaku (via Google News)"
+    "www.marketscreener.com (via Google News)"
    ],
-   "hn_points": 481,
-   "hn_url": "https://news.ycombinator.com/item?id=51079241",
+   "hn_points": 789,
+   "hn_url": "https://news.ycombinator.com/item?id=51097445",
    "kind": "hn"
   },
   {
-   "id": "367c6c042deb959c",
-   "title": "Five 'best brands' to sell on Vinted for those flogging unwanted Christmas gifts",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1ZRbTV1X3FoRVN4cjA0c1IxekFMY3l6Nm15WEROYWdiYmlUVnJUSTJuVVVxa3ltR0VSVUc3U01sWi1QSXIzT1J5X3Z6UTh4MXFEYVpRTS1PNU53a1BBV1UwdmhyWGZZZmJyVGg4ZGR1ZmF4U3dFU1VYdk4ybUZyOHpoRko0a2FQaC1R?oc=5",
-   "source": "The Sun (via Google News)",
-   "category": "reselling",
-   "published": "2026-12-27T12:00:00+00:00",
+   "id": "eebd76522f50bbd8",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "DeepSeek",
+   "published": "2026-12-28T19:51:59+00:00",
    "why": "In 2 sources",
-   "score": 7.0,
+   "score": 14.0,
    "also_in": [
-    "The Irish Sun (via Google News)"
+    "Inside China | Fred Gao (via Google News)"
+   ],
+   "hn_points": 702,
+   "hn_url": "https://news.ycombinator.com/item?id=51093131",
+   "kind": "hn"
+  },
+  {
+   "id": "d57cf898e3332264",
+   "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+   "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+   "source": "The Block",
+   "category": "crypto",
+   "published": "2026-12-28T18:45:16+00:00",
+   "summary": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.",
+   "why": "In 2 sources",
+   "score": 11.0,
+   "also_in": [
+    "Cointelegraph"
    ]
   }
  ],
@@ -55,29 +56,57 @@
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 48293.0,
-    "change_24h": -3.04
+    "usd": 48383.0,
+    "change_24h": 0.36
    },
    {
     "symbol": "ETH",
-    "usd": 1535.2,
-    "change_24h": -3.66
+    "usd": 1550.49,
+    "change_24h": 1.19
    },
    {
     "symbol": "SOL",
-    "usd": 58.78,
-    "change_24h": -2.77
+    "usd": 59.53,
+    "change_24h": 1.44
    }
   ],
-  "updated": "2026-12-28T13:09:43.843136+00:00"
+  "updated": "2026-12-29T12:35:24.693273+00:00"
  },
  "tip": {
   "tag": "coding",
-  "text": "Log inputs and outputs at boundaries: network calls, file writes, external commands."
+  "text": "When an AI coding agent suggests a change, read the diff before you accept it."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-29",
+   "picks": [
+    {
+     "title": "Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "Claude"
+    },
+    {
+     "title": "The Mind of a DeepSeek Engineer",
+     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "DeepSeek"
+    },
+    {
+     "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+     "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+     "source": "The Block",
+     "category": "crypto",
+     "why": "In 2 sources"
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "picks": [
@@ -243,41 +272,6 @@
      "category": "ai",
      "why": "In 3 sources",
      "llm": "GPT"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "picks": [
-    {
-     "title": "Introducing OpenAI Voyager",
-     "url": "https://openai.com/index/voyager",
-     "source": "OpenAI News",
-     "category": "ai",
-     "why": "In 4 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-     "source": "Simon Willison",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "Claude"
-    },
-    {
-     "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-     "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
-     "source": "GitHub Changelog · Copilot",
-     "category": "code",
-     "why": "In 5 sources"
-    },
-    {
-     "title": "GPT-Ada is now in private preview for GitHub Copilot",
-     "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
-     "source": "GitHub Changelog · Copilot",
-     "category": "code",
-     "why": "In 2 sources"
     }
    ]
   }

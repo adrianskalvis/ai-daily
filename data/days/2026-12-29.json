@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-29",
+ "updated": "2026-12-29T12:35:11.566763+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "02098b1a61cb41f2",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Claude",
+   "published": "2026-12-29T01:18:53+00:00",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "www.marketscreener.com (via Google News)"
+   ],
+   "hn_points": 789,
+   "hn_url": "https://news.ycombinator.com/item?id=51097445",
+   "kind": "hn"
+  },
+  {
+   "id": "eebd76522f50bbd8",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "DeepSeek",
+   "published": "2026-12-28T19:51:59+00:00",
+   "why": "In 2 sources",
+   "score": 14.0,
+   "also_in": [
+    "Inside China | Fred Gao (via Google News)"
+   ],
+   "hn_points": 702,
+   "hn_url": "https://news.ycombinator.com/item?id=51093131",
+   "kind": "hn"
+  },
+  {
+   "id": "d57cf898e3332264",
+   "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+   "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+   "source": "The Block",
+   "category": "crypto",
+   "published": "2026-12-28T18:45:16+00:00",
+   "summary": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.",
+   "why": "In 2 sources",
+   "score": 11.0,
+   "also_in": [
+    "Cointelegraph"
+   ]
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 48383.0,
+    "change_24h": 0.36
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1550.49,
+    "change_24h": 1.19
+   },
+   {
+    "symbol": "SOL",
+    "usd": 59.53,
+    "change_24h": 1.44
+   }
+  ],
+  "updated": "2026-12-29T12:35:24.693273+00:00"
+ },
+ "tip": {
+  "tag": "coding",
+  "text": "When an AI coding agent suggests a change, read the diff before you accept it."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}
