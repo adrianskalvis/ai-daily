@@ -1,54 +1,64 @@
 {
- "date": "2026-12-29",
- "updated": "2026-12-29T12:35:11.566763+00:00",
+ "date": "2026-12-30",
+ "updated": "2026-12-30T11:54:33.607062+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "02098b1a61cb41f2",
-   "title": "Removing a fraud prevention test from Claude",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "source": "Hacker News",
+   "id": "05278eb8bc1cba35",
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+   "source": "Reuters (via Google News)",
    "category": "ai",
-   "llm": "Claude",
-   "published": "2026-12-29T01:18:53+00:00",
-   "why": "In 2 sources",
-   "score": 14.0,
+   "llm": "Gemini",
+   "published": "2026-12-29T22:13:28+00:00",
+   "why": "In 20 sources",
+   "score": 25.0,
    "also_in": [
-    "www.marketscreener.com (via Google News)"
-   ],
-   "hn_points": 789,
-   "hn_url": "https://news.ycombinator.com/item?id=51097445",
-   "kind": "hn"
+    "CNBC (via Google News)",
+    "Yahoo Finance (via Google News)",
+    "Al Jazeera (via Google News)",
+    "Engadget (via Google News)",
+    "BleepingComputer (via Google News)",
+    "New York Post (via Google News)",
+    "WSJ (via Google News)",
+    "France 24 (via Google News)",
+    "Euronews (via Google News)",
+    "MacRumors (via Google News)",
+    "The Journal Record (via Google News)",
+    "PYMNTS.com (via Google News)",
+    "The Straits Times (via Google News)",
+    "The Times of India (via Google News)",
+    "Newser (via Google News)",
+    "Nasdaq (via Google News)",
+    "CGTN (via Google News)",
+    "The Times (via Google News)",
+    "Dealroom (via Google News)"
+   ]
   },
   {
-   "id": "eebd76522f50bbd8",
-   "title": "The Mind of a DeepSeek Engineer",
-   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "source": "Hacker News",
+   "id": "0a64d9598dfbb48a",
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "Google AI Blog",
    "category": "ai",
-   "llm": "DeepSeek",
-   "published": "2026-12-28T19:51:59+00:00",
-   "why": "In 2 sources",
-   "score": 14.0,
-   "also_in": [
-    "Inside China | Fred Gao (via Google News)"
-   ],
-   "hn_points": 702,
-   "hn_url": "https://news.ycombinator.com/item?id=51093131",
-   "kind": "hn"
+   "llm": "Gemini",
+   "published": "2026-12-29T15:00:00+00:00",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "why": "Official release",
+   "score": 12.0
   },
   {
-   "id": "d57cf898e3332264",
-   "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-   "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-   "source": "The Block",
-   "category": "crypto",
-   "published": "2026-12-28T18:45:16+00:00",
-   "summary": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.",
-   "why": "In 2 sources",
-   "score": 11.0,
+   "id": "f31d482304d22b4d",
+   "title": "3 Augusta teens charged in Facebook Marketplace armed robbery",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa21CYzBhOE9XS1l3Y0k1eWxnbl9wZHkxTjRhY0MxZTQxZmg2VUNaeTZtcnB4SThOMzlPVHNZZVlQbXYwTS1lcjV2ZUJfcC1oaXVFNV8tbXE2c0s0UHBodWcxdzFGRUgzVzRDaWFFRE9YLUpGcEZjcWg5YXdBMksxaHh6Y0tTR3U4S3FNN2VHMnBrbnNHNmhGTnJhOXQxZHpqaG9PSWFaLTlYV21IbmxzMFFIZThLbGVUNFE0VDRla1JqUXpCTzQ4Skg0Zw?oc=5",
+   "source": "The Augusta Chronicle (via Google News)",
+   "category": "reselling",
+   "published": "2026-12-30T09:03:00+00:00",
+   "why": "In 3 sources",
+   "score": 8.0,
    "also_in": [
-    "Cointelegraph"
+    "WFXG (via Google News)",
+    "WRDW (via Google News)"
    ]
   }
  ],
@@ -56,29 +66,57 @@
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 48383.0,
-    "change_24h": 0.36
+    "usd": 48675.0,
+    "change_24h": 0.86
    },
    {
     "symbol": "ETH",
-    "usd": 1550.49,
-    "change_24h": 1.19
+    "usd": 1581.61,
+    "change_24h": 2.18
    },
    {
     "symbol": "SOL",
-    "usd": 59.53,
-    "change_24h": 1.44
+    "usd": 60.45,
+    "change_24h": 1.56
    }
   ],
-  "updated": "2026-12-29T12:35:24.693273+00:00"
+  "updated": "2026-12-30T11:54:50.496166+00:00"
  },
  "tip": {
   "tag": "coding",
-  "text": "When an AI coding agent suggests a change, read the diff before you accept it."
+  "text": "Give coding agents one task per prompt and a way to verify it, like a test or a command."
  },
  "sources_ok": 61,
  "sources_failed": [],
  "week": [
+  {
+   "date": "2026-12-30",
+   "picks": [
+    {
+     "title": "Google says hacker stole code of two Gemini AI models in data breach",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+     "source": "Reuters (via Google News)",
+     "category": "ai",
+     "why": "In 20 sources",
+     "llm": "Gemini"
+    },
+    {
+     "title": "60 of our biggest announcements in 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+     "source": "Google AI Blog",
+     "category": "ai",
+     "why": "Official release",
+     "llm": "Gemini"
+    },
+    {
+     "title": "3 Augusta teens charged in Facebook Marketplace armed robbery",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa21CYzBhOE9XS1l3Y0k1eWxnbl9wZHkxTjRhY0MxZTQxZmg2VUNaeTZtcnB4SThOMzlPVHNZZVlQbXYwTS1lcjV2ZUJfcC1oaXVFNV8tbXE2c0s0UHBodWcxdzFGRUgzVzRDaWFFRE9YLUpGcEZjcWg5YXdBMksxaHh6Y0tTR3U4S3FNN2VHMnBrbnNHNmhGTnJhOXQxZHpqaG9PSWFaLTlYV21IbmxzMFFIZThLbGVUNFE0VDRla1JqUXpCTzQ4Skg0Zw?oc=5",
+     "source": "The Augusta Chronicle (via Google News)",
+     "category": "reselling",
+     "why": "In 3 sources"
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "picks": [
@@ -244,34 +282,6 @@
      "source": "Hacker News",
      "category": "code",
      "why": "HN 223 points"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "picks": [
-    {
-     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-     "url": "https://mistral.ai/news/mistral-discovery/",
-     "source": "Mistral AI",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "Mistral"
-    },
-    {
-     "title": "Anthropic's Crypto-Notes",
-     "url": "https://github.com/anthropics/crypto-notes",
-     "source": "Hacker News",
-     "category": "crypto",
-     "why": "In 4 sources"
-    },
-    {
-     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-     "url": "https://openai.com/index/chatgpt-financial-services-updates",
-     "source": "OpenAI News",
-     "category": "ai",
-     "why": "In 3 sources",
-     "llm": "GPT"
     }
    ]
   }
