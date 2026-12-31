@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-31",
+ "updated": "2026-12-31T12:21:19.717053+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "49c312667cd9e4e3",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Claude",
+   "published": "2026-12-30T18:09:34+00:00",
+   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+   "why": "In 3 sources",
+   "score": 15.0,
+   "also_in": [
+    "Yahoo Finance (via Google News)",
+    "International Business Times Australia (via Google News)"
+   ],
+   "hn_points": 534,
+   "hn_url": "https://news.ycombinator.com/item?id=51121955",
+   "kind": "hn"
+  },
+  {
+   "id": "b233b46ac25c95a9",
+   "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc?oc=5",
+   "source": "PBS (via Google News)",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-30T14:00:35+00:00",
+   "why": "In 6 sources",
+   "score": 14.0,
+   "also_in": [
+    "Bitdefender (via Google News)",
+    "ABC7 Bay Area (via Google News)",
+    "The Hill (via Google News)",
+    "Homeland Security Today (via Google News)",
+    "Yahoo! Finance Canada (via Google News)"
+   ]
+  },
+  {
+   "id": "6396aec831b3eeb0",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "source": "Hacker News",
+   "category": "code",
+   "published": "2026-12-30T16:34:35+00:00",
+   "why": "HN 611 points",
+   "score": 9.0,
+   "hn_points": 611,
+   "hn_url": "https://news.ycombinator.com/item?id=51120843",
+   "kind": "hn"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 50887.0,
+    "change_24h": 4.67
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1633.99,
+    "change_24h": 3.8
+   },
+   {
+    "symbol": "SOL",
+    "usd": 61.25,
+    "change_24h": 1.64
+   }
+  ],
+  "updated": "2026-12-31T12:21:35.234435+00:00"
+ },
+ "tip": {
+  "tag": "coding",
+  "text": "Keep a CLAUDE.md or README in the repo root. Agents and humans both read it first."
+ },
+ "sources_ok": 60,
+ "sources_failed": [
+  "Google News · xAI Grok"
+ ]
+}

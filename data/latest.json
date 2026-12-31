@@ -1,94 +1,116 @@
 {
- "date": "2026-12-30",
- "updated": "2026-12-30T11:54:33.607062+00:00",
+ "date": "2026-12-31",
+ "updated": "2026-12-31T12:21:19.717053+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "05278eb8bc1cba35",
-   "title": "Google says hacker stole code of two Gemini AI models in data breach",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-   "source": "Reuters (via Google News)",
+   "id": "49c312667cd9e4e3",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source": "Hacker News",
    "category": "ai",
-   "llm": "Gemini",
-   "published": "2026-12-29T22:13:28+00:00",
-   "why": "In 20 sources",
-   "score": 25.0,
-   "also_in": [
-    "CNBC (via Google News)",
-    "Yahoo Finance (via Google News)",
-    "Al Jazeera (via Google News)",
-    "Engadget (via Google News)",
-    "BleepingComputer (via Google News)",
-    "New York Post (via Google News)",
-    "WSJ (via Google News)",
-    "France 24 (via Google News)",
-    "Euronews (via Google News)",
-    "MacRumors (via Google News)",
-    "The Journal Record (via Google News)",
-    "PYMNTS.com (via Google News)",
-    "The Straits Times (via Google News)",
-    "The Times of India (via Google News)",
-    "Newser (via Google News)",
-    "Nasdaq (via Google News)",
-    "CGTN (via Google News)",
-    "The Times (via Google News)",
-    "Dealroom (via Google News)"
-   ]
-  },
-  {
-   "id": "0a64d9598dfbb48a",
-   "title": "60 of our biggest announcements in 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-   "source": "Google AI Blog",
-   "category": "ai",
-   "llm": "Gemini",
-   "published": "2026-12-29T15:00:00+00:00",
-   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-   "why": "Official release",
-   "score": 12.0
-  },
-  {
-   "id": "f31d482304d22b4d",
-   "title": "3 Augusta teens charged in Facebook Marketplace armed robbery",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa21CYzBhOE9XS1l3Y0k1eWxnbl9wZHkxTjRhY0MxZTQxZmg2VUNaeTZtcnB4SThOMzlPVHNZZVlQbXYwTS1lcjV2ZUJfcC1oaXVFNV8tbXE2c0s0UHBodWcxdzFGRUgzVzRDaWFFRE9YLUpGcEZjcWg5YXdBMksxaHh6Y0tTR3U4S3FNN2VHMnBrbnNHNmhGTnJhOXQxZHpqaG9PSWFaLTlYV21IbmxzMFFIZThLbGVUNFE0VDRla1JqUXpCTzQ4Skg0Zw?oc=5",
-   "source": "The Augusta Chronicle (via Google News)",
-   "category": "reselling",
-   "published": "2026-12-30T09:03:00+00:00",
+   "llm": "Claude",
+   "published": "2026-12-30T18:09:34+00:00",
+   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
    "why": "In 3 sources",
-   "score": 8.0,
+   "score": 15.0,
    "also_in": [
-    "WFXG (via Google News)",
-    "WRDW (via Google News)"
+    "Yahoo Finance (via Google News)",
+    "International Business Times Australia (via Google News)"
+   ],
+   "hn_points": 534,
+   "hn_url": "https://news.ycombinator.com/item?id=51121955",
+   "kind": "hn"
+  },
+  {
+   "id": "b233b46ac25c95a9",
+   "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc?oc=5",
+   "source": "PBS (via Google News)",
+   "category": "ai",
+   "llm": "Gemini",
+   "published": "2026-12-30T14:00:35+00:00",
+   "why": "In 6 sources",
+   "score": 14.0,
+   "also_in": [
+    "Bitdefender (via Google News)",
+    "ABC7 Bay Area (via Google News)",
+    "The Hill (via Google News)",
+    "Homeland Security Today (via Google News)",
+    "Yahoo! Finance Canada (via Google News)"
    ]
+  },
+  {
+   "id": "6396aec831b3eeb0",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "source": "Hacker News",
+   "category": "code",
+   "published": "2026-12-30T16:34:35+00:00",
+   "why": "HN 611 points",
+   "score": 9.0,
+   "hn_points": 611,
+   "hn_url": "https://news.ycombinator.com/item?id=51120843",
+   "kind": "hn"
   }
  ],
  "crypto": {
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 48675.0,
-    "change_24h": 0.86
+    "usd": 50887.0,
+    "change_24h": 4.67
    },
    {
     "symbol": "ETH",
-    "usd": 1581.61,
-    "change_24h": 2.18
+    "usd": 1633.99,
+    "change_24h": 3.8
    },
    {
     "symbol": "SOL",
-    "usd": 60.45,
-    "change_24h": 1.56
+    "usd": 61.25,
+    "change_24h": 1.64
    }
   ],
-  "updated": "2026-12-30T11:54:50.496166+00:00"
+  "updated": "2026-12-31T12:21:35.234435+00:00"
  },
  "tip": {
   "tag": "coding",
-  "text": "Give coding agents one task per prompt and a way to verify it, like a test or a command."
+  "text": "Keep a CLAUDE.md or README in the repo root. Agents and humans both read it first."
  },
- "sources_ok": 61,
- "sources_failed": [],
+ "sources_ok": 60,
+ "sources_failed": [
+  "Google News · xAI Grok"
+ ],
  "week": [
+  {
+   "date": "2026-12-31",
+   "picks": [
+    {
+     "title": "SpaceX used Anthropic AI to train Grok",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "In 3 sources",
+     "llm": "Claude"
+    },
+    {
+     "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc?oc=5",
+     "source": "PBS (via Google News)",
+     "category": "ai",
+     "why": "In 6 sources",
+     "llm": "Gemini"
+    },
+    {
+     "title": "Shrooms.md – recreational drugs for your agent",
+     "url": "https://github.com/xraymemory/shrooms.md",
+     "source": "Hacker News",
+     "category": "code",
+     "why": "HN 611 points"
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "picks": [
@@ -254,34 +276,6 @@
      "category": "ai",
      "why": "Official post",
      "llm": "GPT"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "picks": [
-    {
-     "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-     "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-     "source": "Hacker News",
-     "category": "ai",
-     "why": "HN 586 points",
-     "llm": "Claude"
-    },
-    {
-     "title": "A Sonnet for Another Machine",
-     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-     "source": "OpenAI News",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "GPT"
-    },
-    {
-     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-     "source": "Hacker News",
-     "category": "code",
-     "why": "HN 223 points"
     }
    ]
   }
