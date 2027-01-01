@@ -460,6 +460,21 @@
    "date": "2026-12-31",
    "url": "https://github.com/xraymemory/shrooms.md",
    "title": "Shrooms.md – recreational drugs for your agent"
+  },
+  "8b75178096b7165c": {
+   "date": "2027-01-01",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+   "title": "Grok 5 and River-1-Base"
+  },
+  "bf63ea3e0bc63a71": {
+   "date": "2027-01-01",
+   "url": "https://spacexsi.com/news/grok-5",
+   "title": "Grok 5"
+  },
+  "32cc0a7aa8e26327": {
+   "date": "2027-01-01",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
   }
  }
 }

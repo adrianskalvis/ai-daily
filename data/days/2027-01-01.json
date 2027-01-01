@@ -1,0 +1,77 @@
+{
+ "date": "2027-01-01",
+ "updated": "2027-01-01T12:50:44.912626+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "8b75178096b7165c",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "llm": "Grok",
+   "published": "2026-12-31T23:33:36+00:00",
+   "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming…",
+   "why": "In 2 sources",
+   "score": 14.36,
+   "also_in": [
+    "Hacker News"
+   ],
+   "hn_points": 118,
+   "hn_url": "https://news.ycombinator.com/item?id=51140320"
+  },
+  {
+   "id": "bf63ea3e0bc63a71",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Grok",
+   "published": "2026-12-31T20:43:39+00:00",
+   "why": "HN 1057 points",
+   "score": 12.0,
+   "hn_points": 1057,
+   "hn_url": "https://news.ycombinator.com/item?id=51138528",
+   "kind": "hn"
+  },
+  {
+   "id": "32cc0a7aa8e26327",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "source": "Hacker News",
+   "category": "code",
+   "published": "2027-01-01T07:21:10+00:00",
+   "why": "HN 539 points",
+   "score": 9.0,
+   "hn_points": 539,
+   "hn_url": "https://news.ycombinator.com/item?id=51143884",
+   "kind": "hn"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 49261.0,
+    "change_24h": -3.31
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1610.53,
+    "change_24h": -1.68
+   },
+   {
+    "symbol": "SOL",
+    "usd": 60.51,
+    "change_24h": -2.86
+   }
+  ],
+  "updated": "2027-01-01T12:51:00.680350+00:00"
+ },
+ "tip": {
+  "tag": "automation",
+  "text": "Automate the task you did by hand three times. Once is not a pattern."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}

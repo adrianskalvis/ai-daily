@@ -1,56 +1,50 @@
 {
- "date": "2026-12-31",
- "updated": "2026-12-31T12:21:19.717053+00:00",
+ "date": "2027-01-01",
+ "updated": "2027-01-01T12:50:44.912626+00:00",
  "status": "ok",
  "picks": [
   {
-   "id": "49c312667cd9e4e3",
-   "title": "SpaceX used Anthropic AI to train Grok",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "id": "8b75178096b7165c",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "llm": "Grok",
+   "published": "2026-12-31T23:33:36+00:00",
+   "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming…",
+   "why": "In 2 sources",
+   "score": 14.36,
+   "also_in": [
+    "Hacker News"
+   ],
+   "hn_points": 118,
+   "hn_url": "https://news.ycombinator.com/item?id=51140320"
+  },
+  {
+   "id": "bf63ea3e0bc63a71",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
    "source": "Hacker News",
    "category": "ai",
-   "llm": "Claude",
-   "published": "2026-12-30T18:09:34+00:00",
-   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-   "why": "In 3 sources",
-   "score": 15.0,
-   "also_in": [
-    "Yahoo Finance (via Google News)",
-    "International Business Times Australia (via Google News)"
-   ],
-   "hn_points": 534,
-   "hn_url": "https://news.ycombinator.com/item?id=51121955",
+   "llm": "Grok",
+   "published": "2026-12-31T20:43:39+00:00",
+   "why": "HN 1057 points",
+   "score": 12.0,
+   "hn_points": 1057,
+   "hn_url": "https://news.ycombinator.com/item?id=51138528",
    "kind": "hn"
   },
   {
-   "id": "b233b46ac25c95a9",
-   "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc?oc=5",
-   "source": "PBS (via Google News)",
-   "category": "ai",
-   "llm": "Gemini",
-   "published": "2026-12-30T14:00:35+00:00",
-   "why": "In 6 sources",
-   "score": 14.0,
-   "also_in": [
-    "Bitdefender (via Google News)",
-    "ABC7 Bay Area (via Google News)",
-    "The Hill (via Google News)",
-    "Homeland Security Today (via Google News)",
-    "Yahoo! Finance Canada (via Google News)"
-   ]
-  },
-  {
-   "id": "6396aec831b3eeb0",
-   "title": "Shrooms.md – recreational drugs for your agent",
-   "url": "https://github.com/xraymemory/shrooms.md",
+   "id": "32cc0a7aa8e26327",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "url": "https://github.com/openai/codex/issues/71902",
    "source": "Hacker News",
    "category": "code",
-   "published": "2026-12-30T16:34:35+00:00",
-   "why": "HN 611 points",
+   "published": "2027-01-01T07:21:10+00:00",
+   "why": "HN 539 points",
    "score": 9.0,
-   "hn_points": 611,
-   "hn_url": "https://news.ycombinator.com/item?id=51120843",
+   "hn_points": 539,
+   "hn_url": "https://news.ycombinator.com/item?id=51143884",
    "kind": "hn"
   }
  ],
@@ -58,31 +52,57 @@
   "prices": [
    {
     "symbol": "BTC",
-    "usd": 50887.0,
-    "change_24h": 4.67
+    "usd": 49261.0,
+    "change_24h": -3.31
    },
    {
     "symbol": "ETH",
-    "usd": 1633.99,
-    "change_24h": 3.8
+    "usd": 1610.53,
+    "change_24h": -1.68
    },
    {
     "symbol": "SOL",
-    "usd": 61.25,
-    "change_24h": 1.64
+    "usd": 60.51,
+    "change_24h": -2.86
    }
   ],
-  "updated": "2026-12-31T12:21:35.234435+00:00"
+  "updated": "2027-01-01T12:51:00.680350+00:00"
  },
  "tip": {
-  "tag": "coding",
-  "text": "Keep a CLAUDE.md or README in the repo root. Agents and humans both read it first."
+  "tag": "automation",
+  "text": "Automate the task you did by hand three times. Once is not a pattern."
  },
- "sources_ok": 60,
- "sources_failed": [
-  "Google News · xAI Grok"
- ],
+ "sources_ok": 61,
+ "sources_failed": [],
  "week": [
+  {
+   "date": "2027-01-01",
+   "picks": [
+    {
+     "title": "Grok 5 and River-1-Base",
+     "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+     "source": "Simon Willison",
+     "category": "ai",
+     "why": "In 2 sources",
+     "llm": "Grok"
+    },
+    {
+     "title": "Grok 5",
+     "url": "https://spacexsi.com/news/grok-5",
+     "source": "Hacker News",
+     "category": "ai",
+     "why": "HN 1057 points",
+     "llm": "Grok"
+    },
+    {
+     "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+     "url": "https://github.com/openai/codex/issues/71902",
+     "source": "Hacker News",
+     "category": "code",
+     "why": "HN 539 points"
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "picks": [
@@ -248,34 +268,6 @@
      "source": "TechGig (via Google News)",
      "category": "code",
      "why": "In 2 sources"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "picks": [
-    {
-     "title": "Automations cron trigger and more in Copilot for JetBrains",
-     "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-     "source": "GitHub Changelog · Copilot",
-     "category": "code",
-     "why": "In 2 sources"
-    },
-    {
-     "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5",
-     "source": "The Economic Times (via Google News)",
-     "category": "ai",
-     "why": "In 2 sources",
-     "llm": "Grok"
-    },
-    {
-     "title": "Get the most out of GPT-6.3 Astra",
-     "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
-     "source": "OpenAI (YouTube)",
-     "category": "ai",
-     "why": "Official post",
-     "llm": "GPT"
     }
    ]
   }
