@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-02",
+ "updated": "2027-01-02T11:30:12.672354+00:00",
+ "status": "ok",
+ "picks": [
+  {
+   "id": "776a445a09912d5f",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Claude",
+   "published": "2027-01-01T16:38:30+00:00",
+   "why": "HN 314 points",
+   "score": 9.0,
+   "hn_points": 314,
+   "hn_url": "https://news.ycombinator.com/item?id=51148557",
+   "kind": "hn"
+  },
+  {
+   "id": "a3ddbb634769e803",
+   "title": "SpaceX takes ownership of all inputs to Grok",
+   "url": "https://twitter.com/Senerman/status/2138786177440219534",
+   "source": "Hacker News",
+   "category": "ai",
+   "llm": "Grok",
+   "published": "2027-01-01T17:37:41+00:00",
+   "why": "HN 315 points",
+   "score": 9.0,
+   "hn_points": 315,
+   "hn_url": "https://news.ycombinator.com/item?id=51149357",
+   "kind": "hn"
+  }
+ ],
+ "crypto": {
+  "prices": [
+   {
+    "symbol": "BTC",
+    "usd": 47183.0,
+    "change_24h": -4.73
+   },
+   {
+    "symbol": "ETH",
+    "usd": 1531.53,
+    "change_24h": -5.31
+   },
+   {
+    "symbol": "SOL",
+    "usd": 57.72,
+    "change_24h": -4.98
+   }
+  ],
+  "updated": "2027-01-02T11:30:29.421917+00:00"
+ },
+ "tip": {
+  "tag": "automation",
+  "text": "Make scripts idempotent: running twice should not create duplicates or double-send."
+ },
+ "sources_ok": 61,
+ "sources_failed": []
+}
